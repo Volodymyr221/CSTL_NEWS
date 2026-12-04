@@ -1,6 +1,21 @@
 {
   "runs": [
     {
+      "ts": 1796377276779,
+      "mission": "Громада №1",
+      "model": "claude-sonnet-5",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read": 0,
+      "cache_write": 0,
+      "web_searches": 0,
+      "found": 0,
+      "cost_usd": 0.3,
+      "note": "мережевий збій — можливе списання server-side",
+      "effort": "medium",
+      "suspect_usd": 0.3
+    },
+    {
       "ts": 1796321431013,
       "mission": "Громада №1",
       "model": "claude-sonnet-5",
@@ -811,24 +826,11 @@
       "cost_usd": 0.2048,
       "note": "",
       "effort": "medium"
-    },
-    {
-      "ts": 1794409555591,
-      "mission": "olyka:event:жителів-громади-запрошують-до",
-      "model": "claude-opus-5",
-      "input_tokens": 6155,
-      "output_tokens": 545,
-      "cache_read": 0,
-      "cache_write": 0,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0444,
-      "note": "Подія в громаді: Жителів громади запрошують до участі у вебінарах в рамках \"Тижн"
     }
   ],
   "totals": {
-    "cost_usd": 28.197,
-    "runs": 369,
+    "cost_usd": 28.497,
+    "runs": 370,
     "web_searches": 314
   },
   "months": {
@@ -861,13 +863,13 @@
       "fair_usd": 7.8424
     },
     "2026-12": {
-      "cost_usd": 0.9,
-      "runs": 3,
+      "cost_usd": 1.2,
+      "runs": 4,
       "web_searches": 0,
-      "fair_usd": 0.6
+      "fair_usd": 0.9
     }
   },
-  "updated_ts": 1796321431013,
+  "updated_ts": 1796377276779,
   "agent_status": {
     "стан": "пауза",
     "причина": "темп випереджає бюджет — вирівнюється, щоб вистачило до кінця місяця",
