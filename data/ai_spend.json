@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "ts": 1796991913464,
+      "mission": "istoriya:hist:луцька-брама-1630",
+      "model": "claude-opus-5",
+      "input_tokens": 4312,
+      "output_tokens": 288,
+      "cache_read": 0,
+      "cache_write": 0,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0288,
+      "note": "Луцька брама: оборонна споруда Олики, якій майже 400 років"
+    },
+    {
       "ts": 1796991869905,
       "mission": "olyka:hist:громада-в-цифрах",
       "model": "claude-opus-5",
@@ -828,24 +841,11 @@
       "found": 1,
       "cost_usd": 0.0084,
       "note": ""
-    },
-    {
-      "ts": 1794663906273,
-      "mission": "holiday:🌾 День Андрія Первозванного ",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 468,
-      "cache_read": 0,
-      "cache_write": 1132,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0075,
-      "note": ""
     }
   ],
   "totals": {
-    "cost_usd": 23.1981,
-    "runs": 382,
+    "cost_usd": 23.2269,
+    "runs": 383,
     "web_searches": 328
   },
   "months": {
@@ -878,13 +878,13 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 0.7011,
-      "runs": 16,
+      "cost_usd": 0.7299,
+      "runs": 17,
       "web_searches": 14,
-      "fair_usd": 0.7011
+      "fair_usd": 0.7299
     }
   },
-  "updated_ts": 1796991869905,
+  "updated_ts": 1796991913464,
   "agent_status": {
     "стан": "працює",
     "причина": "",
@@ -910,9 +910,9 @@
       "ts": 1796991870551
     },
     "istoriya": {
-      "стан": "стоїть",
-      "причина": "теми вичерпано — потрібні нові факти (editor/plans)",
-      "ts": 1794325498729
+      "стан": "працює",
+      "причина": "остання чернетка: Луцька брама: оборонна споруда Олики, якій майже 400 років",
+      "ts": 1796991914196
     }
   }
 }
