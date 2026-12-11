@@ -9,38 +9,31 @@
 > 🤖 **Блок нижче генерує `scripts/now_update.mjs`. Руками не правити** —
 > при наступному прогоні правку зітре. Проза під блоком не чіпається ніколи.
 
-**Зріз на:** 2026-12-11 14:12 UTC
+**Зріз на:** 2026-12-11 20:05 UTC
 
 | поле | значення |
 |---|---|
 | гілка | `claude/eloquent-allen-7j708m` |
-| останній коміт людини | `a0e547e36` 11.12 14:10 — docs: byyou-план аудиту — done |
+| останній коміт людини | `c83058ad8` 11.12 14:12 — docs: авто-блок пульсу після злиття #1310 |
 | `CACHE_NAME` (з `sw.js`) | `cstl-20261211-1605` |
-| останній PR у `main` | #1309 |
+| останній PR у `main` | #1310 |
 | стендів на диску | 200 |
-| незакомічених файлів | 0 ✅ |
+| незакомічених файлів | 6 ⚠️ |
 | журнал за 2026-12-11 | є ✅ |
 | потік `/byyou` | done — потік не названо |
 
 **Не доїхало в `main`** (чесна мірка — `diff` на дві крапки):
 
-- `.github/workflows/test-vopas.yml`
-- `CSTL NEWS VOVA/NEVYKONANI_ZAVDANNIA.md`
 - `CSTL NEWS VOVA/NOW.md`
 - `CSTL NEWS VOVA/_ai-tools/BYYOU_PLAN.md`
-- `CSTL NEWS VOVA/_ai-tools/SESSION_STATE_VOVA.md`
-- `CSTL NEWS VOVA/docs/AUDYT_2026-12-11.md`
-- `_session-log/vova-2026-12-11b.md`
-- `bundle.js`
-- …ще 7 (повністю — `git diff --name-only origin/main..HEAD`)
 
 **Останні кроки (без автокомітів парсерів):**
 
+- `c83058ad8` 11.12 14:12 — docs: авто-блок пульсу після злиття #1310
 - `a0e547e36` 11.12 14:10 — docs: byyou-план аудиту — done
 - `57c1ee47a` 11.12 14:08 — docs: журнал, пульс і літопис — аудит 11.12 і фікс блокерів
 - `c48a34239` 11.12 14:05 — fix: блокери аудиту 11.12 — порожній день автобусів, свята без «вихідних» + 2027, revoke службових функцій
 - `7b65c492d` 11.12 14:05 — Merge remote-tracking branch 'origin/main' into claude/eloquent-allen-7j708m
-- `7a01f7597` 11.12 14:00 — chore(vopas): діагностика сторінки пошуку — скрипт, на який посилався test-vopas
 
 <!-- AUTO:END -->
 
