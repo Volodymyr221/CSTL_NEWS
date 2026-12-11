@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "ts": 1796991869905,
+      "mission": "olyka:hist:громада-в-цифрах",
+      "model": "claude-opus-5",
+      "input_tokens": 6106,
+      "output_tokens": 295,
+      "cache_read": 0,
+      "cache_write": 0,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0379,
+      "note": "Олицька громада в цифрах"
+    },
+    {
       "ts": 1796991670492,
       "mission": "Громада:dedup",
       "model": "claude-sonnet-5",
@@ -828,24 +841,11 @@
       "found": 1,
       "cost_usd": 0.0075,
       "note": ""
-    },
-    {
-      "ts": 1794663894757,
-      "mission": "holiday:🇺🇦 День Гідності та Свободи",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 458,
-      "cache_read": 0,
-      "cache_write": 1139,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0074,
-      "note": ""
     }
   ],
   "totals": {
-    "cost_usd": 23.1602,
-    "runs": 381,
+    "cost_usd": 23.1981,
+    "runs": 382,
     "web_searches": 328
   },
   "months": {
@@ -878,13 +878,13 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 0.6632,
-      "runs": 15,
+      "cost_usd": 0.7011,
+      "runs": 16,
       "web_searches": 14,
-      "fair_usd": 0.6632
+      "fair_usd": 0.7011
     }
   },
-  "updated_ts": 1796991670492,
+  "updated_ts": 1796991869905,
   "agent_status": {
     "стан": "працює",
     "причина": "",
@@ -905,9 +905,9 @@
       "ts": 1795103946798
     },
     "olyka": {
-      "стан": "стоїть",
-      "причина": "теми вичерпано — потрібні нові факти (editor/plans)",
-      "ts": 1795019025376
+      "стан": "працює",
+      "причина": "остання чернетка: Олицька громада в цифрах",
+      "ts": 1796991870551
     },
     "istoriya": {
       "стан": "стоїть",
