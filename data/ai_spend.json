@@ -1,6 +1,75 @@
 {
   "runs": [
     {
+      "ts": 1796991670492,
+      "mission": "Громада:dedup",
+      "model": "claude-sonnet-5",
+      "input_tokens": 11299,
+      "output_tokens": 12,
+      "cache_read": 0,
+      "cache_write": 0,
+      "web_searches": 0,
+      "found": 0,
+      "cost_usd": 0.0227,
+      "note": ""
+    },
+    {
+      "ts": 1796991668977,
+      "mission": "Громада №4",
+      "model": "claude-sonnet-5",
+      "input_tokens": 6,
+      "output_tokens": 3470,
+      "cache_read": 35672,
+      "cache_write": 35285,
+      "web_searches": 4,
+      "found": 2,
+      "cost_usd": 0.1701,
+      "note": "",
+      "effort": "medium"
+    },
+    {
+      "ts": 1796991614737,
+      "mission": "Громада №3",
+      "model": "claude-sonnet-5",
+      "input_tokens": 6,
+      "output_tokens": 3993,
+      "cache_read": 38287,
+      "cache_write": 38057,
+      "web_searches": 4,
+      "found": 2,
+      "cost_usd": 0.1827,
+      "note": "",
+      "effort": "medium"
+    },
+    {
+      "ts": 1796991551734,
+      "mission": "Громада №2",
+      "model": "claude-sonnet-5",
+      "input_tokens": 6,
+      "output_tokens": 4456,
+      "cache_read": 36066,
+      "cache_write": 28860,
+      "web_searches": 3,
+      "found": 2,
+      "cost_usd": 0.1539,
+      "note": "",
+      "effort": "medium"
+    },
+    {
+      "ts": 1796991478511,
+      "mission": "Громада №1",
+      "model": "claude-sonnet-5",
+      "input_tokens": 6,
+      "output_tokens": 2841,
+      "cache_read": 35168,
+      "cache_write": 27345,
+      "web_searches": 3,
+      "found": 2,
+      "cost_usd": 0.1338,
+      "note": "",
+      "effort": "medium"
+    },
+    {
       "ts": 1796980612892,
       "mission": "Громада №1",
       "model": "claude-sonnet-5",
@@ -772,77 +841,12 @@
       "found": 1,
       "cost_usd": 0.0074,
       "note": ""
-    },
-    {
-      "ts": 1794663885088,
-      "mission": "holiday:⛪ Введення в храм Пресвятої ",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 526,
-      "cache_read": 0,
-      "cache_write": 1122,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0081,
-      "note": ""
-    },
-    {
-      "ts": 1794581445515,
-      "mission": "holiday:⛪ День Святого Миколая Чудот",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 495,
-      "cache_read": 0,
-      "cache_write": 1222,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.008,
-      "note": ""
-    },
-    {
-      "ts": 1794581433454,
-      "mission": "holiday:🌾 День Андрія Первозванного ",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 451,
-      "cache_read": 0,
-      "cache_write": 1132,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0073,
-      "note": ""
-    },
-    {
-      "ts": 1794581422087,
-      "mission": "holiday:🇺🇦 День Гідності та Свободи",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 523,
-      "cache_read": 0,
-      "cache_write": 1139,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0081,
-      "note": ""
-    },
-    {
-      "ts": 1794581411117,
-      "mission": "holiday:⛪ Введення в храм Пресвятої ",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 516,
-      "cache_read": 0,
-      "cache_write": 1122,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.008,
-      "note": ""
     }
   ],
   "totals": {
-    "cost_usd": 22.497,
-    "runs": 376,
-    "web_searches": 314
+    "cost_usd": 23.1602,
+    "runs": 381,
+    "web_searches": 328
   },
   "months": {
     "2026-07": {
@@ -874,19 +878,19 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 0.0,
-      "runs": 10,
-      "web_searches": 0,
-      "fair_usd": 0.0
+      "cost_usd": 0.6632,
+      "runs": 15,
+      "web_searches": 14,
+      "fair_usd": 0.6632
     }
   },
-  "updated_ts": 1796980612892,
+  "updated_ts": 1796991670492,
   "agent_status": {
-    "стан": "пауза",
-    "причина": "темп випереджає бюджет — вирівнюється, щоб вистачило до кінця місяця",
-    "відновиться": "11.12",
-    "ts": 1796926437540,
-    "витрачено_міс": 2.7,
+    "стан": "працює",
+    "причина": "",
+    "відновиться": "",
+    "ts": 1796991669979,
+    "витрачено_міс": 0.6405,
     "стеля_міс": 8.0
   },
   "agents_state": {
