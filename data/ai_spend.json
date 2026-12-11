@@ -10,10 +10,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1796871834932,
@@ -25,10 +25,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1796775000804,
@@ -40,10 +40,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1796608363194,
@@ -55,10 +55,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1796521291170,
@@ -70,10 +70,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1796435297632,
@@ -85,10 +85,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1796377276779,
@@ -100,10 +100,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1796321431013,
@@ -115,10 +115,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1796227628936,
@@ -130,10 +130,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1796090806911,
@@ -145,10 +145,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1796002019351,
@@ -160,10 +160,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1795917931656,
@@ -175,10 +175,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1795838090637,
@@ -190,10 +190,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1795747885519,
@@ -205,10 +205,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1795580147395,
@@ -220,10 +220,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1795481552568,
@@ -235,10 +235,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1795437931128,
@@ -250,10 +250,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1795401981978,
@@ -265,10 +265,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1795383982839,
@@ -280,10 +280,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1795360700995,
@@ -295,10 +295,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1795330215253,
@@ -310,10 +310,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1795303061631,
@@ -325,10 +325,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1795283892475,
@@ -340,10 +340,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1795259009903,
@@ -355,10 +355,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1795227423064,
@@ -370,10 +370,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1795208788655,
@@ -385,10 +385,10 @@
       "cache_write": 0,
       "web_searches": 0,
       "found": 0,
-      "cost_usd": 0.3,
-      "note": "мережевий збій — можливе списання server-side",
+      "cost_usd": 0.0,
+      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
-      "suspect_usd": 0.3
+      "suspect_usd": 0.0
     },
     {
       "ts": 1795017348714,
@@ -840,7 +840,7 @@
     }
   ],
   "totals": {
-    "cost_usd": 30.297,
+    "cost_usd": 22.497,
     "runs": 376,
     "web_searches": 314
   },
@@ -868,16 +868,16 @@
       "fair_usd": 6.2746
     },
     "2026-11": {
-      "cost_usd": 8.1424,
+      "cost_usd": 3.3424,
       "runs": 114,
       "web_searches": 50,
-      "fair_usd": 7.8424
+      "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 3.0,
+      "cost_usd": 0.0,
       "runs": 10,
       "web_searches": 0,
-      "fair_usd": 2.7
+      "fair_usd": 0.0
     }
   },
   "updated_ts": 1796980612892,

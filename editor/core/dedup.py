@@ -45,7 +45,10 @@ def _call(prompt: str, api_key: str):
     try:
         resp = json.loads(urllib.request.urlopen(req, timeout=90).read().decode("utf-8"))
     except urllib.error.HTTPError as e:
-        print(f"✗ dedup API HTTP {e.code}: {e.read().decode('utf-8','replace')[:200]}")
+        тіло = e.read().decode('utf-8', 'replace')[:300]
+        from editor.core import spend
+        spend.помітити_відмову(e.code, тіло)
+        print(f"✗ dedup API HTTP {e.code}: {тіло[:200]}")
         return None, usage
     except Exception as e:
         print(f"✗ dedup API: {e}")

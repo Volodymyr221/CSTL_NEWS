@@ -94,7 +94,11 @@ def main():
         print(f"  • {d.title}  [{img} {d.image_query}]")
     where = "dry" if args.dry_run else (args.sink or mission.get("sink"))
     print(f"— готово: {len(drafts)} чернеток (sink: {where})")
-    if not args.dry_run:
+    if not args.dry_run and spend.без_коштів():
+        # 🔴 11.12 — порожній рахунок перекриває все нижче: інакше 0 чернеток читався б
+        # як «теми вичерпано» (саме так адмінка брехала з ~20.11).
+        spend.set_agent_state(_агент(mission), "стоїть", spend.ПРИЧИНА_БЕЗ_КОШТІВ)
+    elif not args.dry_run:
         # 🔑 0 чернеток у місії з ПЛАНОМ = теми вичерпано: агент пише лише з фактів,
         # тож без нових фактів він стоятиме мовчки (аудит 07.11). Для календарної
         # місії (свята) 0 — нормальний стан: у вікні просто нема свята.
