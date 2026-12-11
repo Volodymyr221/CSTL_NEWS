@@ -35,6 +35,12 @@ from typing import Any
 
 from bs4 import BeautifulSoup
 
+try:
+    from zoneinfo import ZoneInfo
+    KYIV_TZ = ZoneInfo("Europe/Kyiv")
+except Exception:  # noqa: BLE001 — без бази поясів (рідко) лишаємось хоч на зимовому
+    KYIV_TZ = datetime.timezone(datetime.timedelta(hours=2))
+
 # ── Конфіг ────────────────────────────────────────────────────────────────
 
 # ВАЖЛИВО: запитуємо ПОВНІ маршрути кінець-до-кінця, НЕ Олика-центричні сегменти.
@@ -546,7 +552,12 @@ def get_21_days() -> list[datetime.date]:
 
 
 def main() -> int:
-    now_kyiv = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3)))
+    # 🔴 11.12: тут стояв фіксований зсув +3 год — літній час, зашитий
+    # назавжди. Після переведення годинника (остання неділя жовтня) Київ живе за
+    # UTC+2, і всю зиму «Оновлено» показувало на годину більше (на телефоні 20:30,
+    # на екрані «Оновлено: 20:54»), а `cur_now_min` зсувався на годину. Пояс
+    # «Europe/Kyiv» сам знає про обидва переходи.
+    now_kyiv = datetime.datetime.now(KYIV_TZ)
     today = now_kyiv.date()  # Київ час, бо fetchedAt теж Київ
     week_days = get_21_days()
     monday = today - datetime.timedelta(days=today.weekday())

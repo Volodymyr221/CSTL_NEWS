@@ -2987,18 +2987,25 @@ def parse_html_source(source: dict, seen_urls: set, seen_by_section: dict) -> li
 def _parse_rayon_date(text: str) -> int | None:
     """Дата rayon.in.ua: «21.07.2026 14:58» (київський час) → Unix ms (UTC).
 
-    На сайті час київський (UTC+3 влітку). Інші джерела зберігають UTC, тож
-    приводимо і цей до UTC (−3 год), щоб порядок стрічки не збивався.
+    На сайті час київський. Інші джерела зберігають UTC, тож приводимо і цей
+    до UTC, щоб порядок стрічки не збивався.
+
+    🔴 11.12: тут стояло «−3 год» назавжди — правда лише влітку. Узимку Київ
+    живе за UTC+2, і кожна новина rayon.in.ua отримувала час на годину раніший.
+    Тепер зсув бере пояс «Europe/Kyiv», який знає про обидва переходи.
     """
     m = re.search(r"(\d{1,2})\.(\d{2})\.(\d{4})\s+(\d{1,2}):(\d{2})", text)
     if not m:
         return _parse_date_uk(text)   # лише дата без часу → загальний парсер
     d, mo, y, hh, mm = (int(g) for g in m.groups())
     try:
-        dt = datetime.datetime(y, mo, d, hh, mm) - datetime.timedelta(hours=3)  # Київ→UTC
-        # timegm через календар: трактуємо як UTC (не локаль раннера)
-        import calendar
-        return int(calendar.timegm(dt.timetuple()) * 1000)
+        try:
+            from zoneinfo import ZoneInfo
+            kyiv = ZoneInfo("Europe/Kyiv")
+        except Exception:  # noqa: BLE001
+            kyiv = datetime.timezone(datetime.timedelta(hours=2))
+        dt = datetime.datetime(y, mo, d, hh, mm, tzinfo=kyiv)  # київський настінний час
+        return int(dt.timestamp() * 1000)
     except ValueError:
         return None
 
