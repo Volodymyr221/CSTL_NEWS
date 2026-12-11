@@ -14,25 +14,26 @@
 | поле | значення |
 |---|---|
 | гілка | `claude/fervent-maxwell-i5yzzl` |
-| останній коміт людини | `a3f15ae95` 11.12 10:27 — Merge remote-tracking branch 'origin/main' into claude/fervent-maxwell-i5yzzl |
+| останній коміт людини | `56974c0c3` 11.12 10:27 — docs: NOW — агенти стоять через баланс Anthropic (знайдено після злиття #1307) |
 | `CACHE_NAME` (з `sw.js`) | `cstl-20261107-2115` |
 | останній PR у `main` | #1307 |
 | стендів на диску | 200 |
-| незакомічених файлів | 2 ⚠️ |
+| незакомічених файлів | 0 ✅ |
 | журнал за 2026-12-11 | є ✅ |
 | потік `/byyou` | idle — потік не названо |
 
 **Не доїхало в `main`** (чесна мірка — `diff` на дві крапки):
 
-- ✅ нічого. Уся робота гілки вже в `main`.
+- `CSTL NEWS VOVA/NOW.md`
+- `_session-log/vova-2026-12-11.md`
 
 **Останні кроки (без автокомітів парсерів):**
 
+- `56974c0c3` 11.12 10:27 — docs: NOW — агенти стоять через баланс Anthropic (знайдено після злиття #1307)
 - `a3f15ae95` 11.12 10:27 — Merge remote-tracking branch 'origin/main' into claude/fervent-maxwell-i5yzzl
 - `edc7cc9c0` 11.12 10:25 — Банк фактів для агентів + огляд проєкту + передача (11.12) (#1307)
 - `2cb903dff` 11.12 10:25 — docs(now): авто-блок
 - `6be7df929` 11.12 10:25 — docs: передача в новий чат — 11.12
-- `43c8a75a7` 11.12 10:24 — Merge remote-tracking branch 'origin/main' into claude/fervent-maxwell-i5yzzl
 
 <!-- AUTO:END -->
 
