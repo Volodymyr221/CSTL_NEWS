@@ -32,7 +32,7 @@ jobs:
             wc -c tmp_vopas_response.html
             echo ""
             echo "=== СТРУКТУРА КАРТКИ РЕЙСУ (3500 символів навколо першого result-date) ==="
-            python3 scripts/dump_vopas_html.py
+            pip install -q beautifulsoup4 && python3 scripts/dump_vopas_html.py
             echo ""
             echo "=== ВСІ УНІКАЛЬНІ result-* КЛАСИ ==="
             grep -oE 'class="[^"]*result-[^"]*"' tmp_vopas_response.html | sort -u | head -30
