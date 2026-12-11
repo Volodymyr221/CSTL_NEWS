@@ -23,7 +23,7 @@ const рейс = (i, час) => ({
 });
 
 // Сцена: сьогодні — скільки скажемо, завтра — 24.
-async function сцена({ сьогодні }) {
+async function сцена({ сьогодні, безДня = false }) {
   const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true,
                                    hasTouch: true, serviceWorkers: 'block' });
   const p = await ctx.newPage();
@@ -41,7 +41,7 @@ async function сцена({ сьогодні }) {
     carriers: { c1: { name: 'Перевізник', phone: '' } },
     days: {
       [iso(-1)]: { routes: Array.from({ length: 24 }, (_, i) => рейс(i, '08:00')), fetchedAt: '', fetchedTime: '09:00' },
-      [iso(0)]:  { routes: Array.from({ length: сьогодні }, (_, i) => рейс(100 + i, '23:50')), fetchedAt: '', fetchedTime: '09:00' },
+      ...(безДня ? {} : { [iso(0)]: { routes: Array.from({ length: сьогодні }, (_, i) => рейс(100 + i, '23:50')), fetchedAt: '', fetchedTime: '09:00' } }),
       [iso(1)]:  { routes: Array.from({ length: 24 }, (_, i) => рейс(200 + i, '08:00')), fetchedAt: '', fetchedTime: '09:00' },
     },
   };
@@ -105,6 +105,24 @@ const b = await launch(chromium);
   await c2.close();
   ok('📐 нижче третини — кажемо, вище — мовчимо',
      !!нижче && вище === null, `7 → ${нижче ? 'є' : 'нема'} · 9 → ${вище ? 'є' : 'нема'}`);
+}
+
+// ── 4. 🔴 ПОРОЖНІЙ ДЕНЬ — «НЕ ЗНАЄМО», А НЕ «НЕ ЗАПЛАНОВАНО» (аудит 11.12) ──
+//
+// Живий випадок: 22.12 у даних 0 рейсів (VOPAS ще не виставив продаж), а табло
+// о 08:00 писало «СЬОГОДНІ РЕЙСІВ БІЛЬШЕ НЕ ЗАПЛАНОВАНО». Те саме — день, якого
+// у файлі немає взагалі (парсер зупинився).
+const табло = (p) => p.evaluate(() =>
+  (document.querySelector('#bus-smart-row')?.textContent || '').replace(/\s+/g, ' ').trim());
+for (const [назва, опції] of [['0 рейсів у даних', { сьогодні: 0 }], ['дня немає у файлі', { сьогодні: 0, безДня: true }]]) {
+  const { ctx, p } = await сцена(опції);
+  const r = await рядок(p);
+  const t = await табло(p);
+  ok(`🔴 ${назва}: рядок «Джерело ще не показує рейсів» є`,
+     !!r && /Джерело ще не показує рейсів на \d{2}\.\d{2}\.\d{4}/.test(r.текст) && r.словом === 'VOPAS', r?.текст);
+  ok(`🛑 ${назва}: табло НЕ каже «не заплановано»`,
+     !/НЕ ЗАПЛАНОВАНО|НЕ ЗНАЙДЕНО/.test(t) && /ДАНИХ ПРО РЕЙСИ/.test(t), t);
+  await ctx.close();
 }
 
 await stop();
