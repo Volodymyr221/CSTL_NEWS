@@ -144,7 +144,9 @@ class BrandWriter(Writer):
             with urllib.request.urlopen(req, timeout=120) as r:
                 дані = json.loads(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
-            print(f"  ✗ Anthropic {e.code}: {e.read().decode('utf-8', 'ignore')[:200]}")
+            тіло = e.read().decode('utf-8', 'ignore')[:300]
+            spend.помітити_відмову(e.code, тіло)
+            print(f"  ✗ Anthropic {e.code}: {тіло[:200]}")
             return None
         except Exception as e:
             print(f"  ✗ Anthropic: {e}")

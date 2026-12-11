@@ -77,7 +77,9 @@ class AIWriter(Writer):
                          "content-type": "application/json"})
             resp = json.loads(urllib.request.urlopen(req, timeout=120).read().decode("utf-8"))
         except urllib.error.HTTPError as e:
-            print(f"✗ writer API HTTP {e.code}: {e.read().decode('utf-8','replace')[:300]}")
+            тіло = e.read().decode('utf-8', 'replace')[:300]
+            spend.помітити_відмову(e.code, тіло)
+            print(f"✗ writer API HTTP {e.code}: {тіло}")
             return None
         except Exception as e:
             print(f"✗ writer API: {e}")
