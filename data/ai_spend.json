@@ -1,6 +1,21 @@
 {
   "runs": [
     {
+      "ts": 1796980612892,
+      "mission": "Громада №1",
+      "model": "claude-sonnet-5",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read": 0,
+      "cache_write": 0,
+      "web_searches": 0,
+      "found": 0,
+      "cost_usd": 0.3,
+      "note": "мережевий збій — можливе списання server-side",
+      "effort": "medium",
+      "suspect_usd": 0.3
+    },
+    {
       "ts": 1796871834932,
       "mission": "Громада №1",
       "model": "claude-sonnet-5",
@@ -822,24 +837,11 @@
       "found": 1,
       "cost_usd": 0.008,
       "note": ""
-    },
-    {
-      "ts": 1794497537226,
-      "mission": "holiday:⛪ День Святого Миколая Чудот",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 520,
-      "cache_read": 0,
-      "cache_write": 1222,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0083,
-      "note": ""
     }
   ],
   "totals": {
-    "cost_usd": 29.997,
-    "runs": 375,
+    "cost_usd": 30.297,
+    "runs": 376,
     "web_searches": 314
   },
   "months": {
@@ -872,13 +874,13 @@
       "fair_usd": 7.8424
     },
     "2026-12": {
-      "cost_usd": 2.7,
-      "runs": 9,
+      "cost_usd": 3.0,
+      "runs": 10,
       "web_searches": 0,
-      "fair_usd": 2.4
+      "fair_usd": 2.7
     }
   },
-  "updated_ts": 1796871834932,
+  "updated_ts": 1796980612892,
   "agent_status": {
     "стан": "пауза",
     "причина": "темп випереджає бюджет — вирівнюється, щоб вистачило до кінця місяця",
