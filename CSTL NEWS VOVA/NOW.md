@@ -14,25 +14,29 @@
 | поле | значення |
 |---|---|
 | гілка | `claude/fervent-maxwell-i5yzzl` |
-| останній коміт людини | `43c8a75a7` 11.12 10:24 — Merge remote-tracking branch 'origin/main' into claude/fervent-maxwell-i5yzzl |
+| останній коміт людини | `6be7df929` 11.12 10:25 — docs: передача в новий чат — 11.12 |
 | `CACHE_NAME` (з `sw.js`) | `cstl-20261107-2115` |
 | останній PR у `main` | не видно в останніх комітах |
 | стендів на диску | 200 |
-| незакомічених файлів | 3 ⚠️ |
+| незакомічених файлів | 0 ✅ |
 | журнал за 2026-12-11 | є ✅ |
 | потік `/byyou` | idle — потік не названо |
 
 **Не доїхало в `main`** (чесна мірка — `diff` на дві крапки):
 
+- `CSTL NEWS VOVA/NOW.md`
+- `CSTL NEWS VOVA/_ai-tools/SESSION_STATE_VOVA.md`
 - `CSTL NEWS VOVA/docs/OGLYAD_PROEKTU_2026-11-14.md`
 - `_session-log/vova-2026-10-31.md`
+- `_session-log/vova-2026-12-11.md`
 - `editor/plans/istoriya_hromady.json`
 - `editor/plans/olyka_castle.json`
 - `scripts/test_editor_pools.py`
-- `scripts/test_history_routing.py`
+- …ще 1 (повністю — `git diff --name-only origin/main..HEAD`)
 
 **Останні кроки (без автокомітів парсерів):**
 
+- `6be7df929` 11.12 10:25 — docs: передача в новий чат — 11.12
 - `43c8a75a7` 11.12 10:24 — Merge remote-tracking branch 'origin/main' into claude/fervent-maxwell-i5yzzl
 - `52824d944` 11.12 09:16 — ai(news): памʼять+чернетки+витрати 11.12 09:16 UTC
 - `6ccb19f0f` 10.12 18:13 — ai(news): памʼять+чернетки+витрати 10.12 18:13 UTC
