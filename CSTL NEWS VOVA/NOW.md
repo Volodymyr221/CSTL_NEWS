@@ -9,36 +9,37 @@
 > 🤖 **Блок нижче генерує `scripts/now_update.mjs`. Руками не правити** —
 > при наступному прогоні правку зітре. Проза під блоком не чіпається ніколи.
 
-**Зріз на:** 2026-12-11 20:14 UTC
+**Зріз на:** 2026-12-12 22:19 UTC
 
 | поле | значення |
 |---|---|
 | гілка | `claude/eloquent-allen-7j708m` |
-| останній коміт людини | `4bb3957bf` 11.12 20:06 — fix(time): київський час у парсерах — Europe/Kyiv замість зашитого UTC+3 |
+| останній коміт людини | `51f171c96` 12.12 08:59 — creatives: нові екрани на слайдах 2, 3, 6 |
 | `CACHE_NAME` (з `sw.js`) | `cstl-20261211-1605` |
-| останній PR у `main` | #1310 |
+| останній PR у `main` | #1311 |
 | стендів на диску | 200 |
-| незакомічених файлів | 3 ⚠️ |
-| журнал за 2026-12-11 | є ✅ |
+| незакомічених файлів | 9 ⚠️ |
+| журнал за 2026-12-12 | **НЕМАЄ** ⚠️ |
 | потік `/byyou` | done — потік не названо |
 
 **Не доїхало в `main`** (чесна мірка — `diff` на дві крапки):
 
-- `.github/workflows/tests.yml`
 - `CSTL NEWS VOVA/NOW.md`
-- `CSTL NEWS VOVA/_ai-tools/BYYOU_PLAN.md`
+- `CSTL NEWS VOVA/docs/KREATYVY_ZAPUSKU.md`
 - `_session-log/vova-2026-12-11b.md`
-- `scripts/parse_rss.py`
-- `scripts/parse_vopas.py`
-- `scripts/test_kyiv_time.py`
+- `launch/creatives-zyma/gen_apple.py`
+- `launch/creatives-zyma/generator.py`
+- `launch/creatives-zyma/logo_med.png`
+- `launch/creatives-zyma/render.js`
+- `launch/creatives-zyma/render2.js`
 
 **Останні кроки (без автокомітів парсерів):**
 
+- `51f171c96` 12.12 08:59 — creatives: нові екрани на слайдах 2, 3, 6
+- `444c82b29` 11.12 23:22 — creatives: Apple-стиль каруселі (світла/темна) з оригінальним медальйоном
+- `31af7e799` 11.12 20:14 — docs(креативи): зимовий стиль замість листя + генератор тестової каруселі
 - `4bb3957bf` 11.12 20:06 — fix(time): київський час у парсерах — Europe/Kyiv замість зашитого UTC+3
 - `67891a313` 11.12 20:05 — Merge origin/main into claude/eloquent-allen-7j708m
-- `c83058ad8` 11.12 14:12 — docs: авто-блок пульсу після злиття #1310
-- `a0e547e36` 11.12 14:10 — docs: byyou-план аудиту — done
-- `aacde8db8` 11.12 14:09 — Аудит 11.12 + фікс блокерів запуску (#1310)
 
 <!-- AUTO:END -->
 
