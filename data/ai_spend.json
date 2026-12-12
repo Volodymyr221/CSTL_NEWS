@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "ts": 1797035079923,
+      "mission": "olyka:event:державна-установа-всеукраїнський-молодіжний",
+      "model": "claude-opus-5",
+      "input_tokens": 6119,
+      "output_tokens": 388,
+      "cache_read": 0,
+      "cache_write": 0,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0403,
+      "note": "Подія в громаді: Державна установа «Всеукраїнський молодіжний центр» закликає мо"
+    },
+    {
       "ts": 1797033121676,
       "mission": "holiday:⛪ Різдво за старим стилем (У",
       "model": "claude-sonnet-5",
@@ -824,24 +837,11 @@
       "cost_usd": 0.1688,
       "note": "",
       "effort": "medium"
-    },
-    {
-      "ts": 1794695484651,
-      "mission": "Громада:dedup",
-      "model": "claude-sonnet-5",
-      "input_tokens": 11214,
-      "output_tokens": 12,
-      "cache_read": 0,
-      "cache_write": 0,
-      "web_searches": 0,
-      "found": 0,
-      "cost_usd": 0.0225,
-      "note": ""
     }
   ],
   "totals": {
-    "cost_usd": 23.2687,
-    "runs": 388,
+    "cost_usd": 23.309,
+    "runs": 389,
     "web_searches": 328
   },
   "months": {
@@ -874,13 +874,13 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 0.7717,
-      "runs": 22,
+      "cost_usd": 0.812,
+      "runs": 23,
       "web_searches": 14,
-      "fair_usd": 0.7717
+      "fair_usd": 0.812
     }
   },
-  "updated_ts": 1797033121676,
+  "updated_ts": 1797035079923,
   "agent_status": {
     "стан": "працює",
     "причина": "",
@@ -902,8 +902,8 @@
     },
     "olyka": {
       "стан": "працює",
-      "причина": "остання чернетка: Олицька громада в цифрах",
-      "ts": 1796991870551
+      "причина": "остання чернетка: Подія в громаді: Державна установа «Всеукраїнський молодіжний центр» закликає мо",
+      "ts": 1797035080794
     },
     "istoriya": {
       "стан": "працює",
