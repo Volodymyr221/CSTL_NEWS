@@ -3,6 +3,9 @@
 Логотип — оригінальний медальйон Вови (logo_med.png, вирізаний по колу з його файлу)."""
 import pathlib, sys
 from gen import SHOTS, STATUS, data_uri, qr_svg
+# 12.12: Вова перезняв екрани для слайдів 2, 3 і 6
+_UP = pathlib.Path('/root/.claude/uploads/14711fcd-2e97-5388-904c-ff72de1c5f80')
+SHOTS.update(home=_UP / 'c7bba598-image.png', feed=_UP / '85e05eae-image.png', bus=_UP / 'd0476d20-image.png')
 
 C = pathlib.Path(__file__).parent
 LOGO = data_uri(C / 'logo_med.png')
