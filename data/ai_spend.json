@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "ts": 1797117588256,
+      "mission": "istoriya:hist:магдебурзьке-право-1564",
+      "model": "claude-opus-5",
+      "input_tokens": 4295,
+      "output_tokens": 408,
+      "cache_read": 0,
+      "cache_write": 0,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0317,
+      "note": "Олика з магдебурзьким правом: коли містечко стало самоврядним"
+    },
+    {
       "ts": 1797115099785,
       "mission": "holiday:⛪ Різдво за старим стилем (У",
       "model": "claude-sonnet-5",
@@ -823,24 +836,11 @@
       "found": 1,
       "cost_usd": 0.0071,
       "note": ""
-    },
-    {
-      "ts": 1794752131279,
-      "mission": "holiday:⛪ День Святого Миколая Чудот",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 500,
-      "cache_read": 0,
-      "cache_write": 1222,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0081,
-      "note": ""
     }
   ],
   "totals": {
-    "cost_usd": 23.35,
-    "runs": 394,
+    "cost_usd": 23.3817,
+    "runs": 395,
     "web_searches": 328
   },
   "months": {
@@ -873,13 +873,13 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 0.853,
-      "runs": 28,
+      "cost_usd": 0.8847,
+      "runs": 29,
       "web_searches": 14,
-      "fair_usd": 0.853
+      "fair_usd": 0.8847
     }
   },
-  "updated_ts": 1797115099785,
+  "updated_ts": 1797117588256,
   "agent_status": {
     "стан": "працює",
     "причина": "",
@@ -906,8 +906,8 @@
     },
     "istoriya": {
       "стан": "працює",
-      "причина": "остання чернетка: Луцька брама: оборонна споруда Олики, якій майже 400 років",
-      "ts": 1796991914196
+      "причина": "остання чернетка: Олика з магдебурзьким правом: коли містечко стало самоврядним",
+      "ts": 1797117589255
     }
   }
 }
