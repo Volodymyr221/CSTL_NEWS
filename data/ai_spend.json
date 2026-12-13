@@ -1,6 +1,33 @@
 {
   "runs": [
     {
+      "ts": 1797150976308,
+      "mission": "Громада:dedup",
+      "model": "claude-sonnet-5",
+      "input_tokens": 10808,
+      "output_tokens": 12,
+      "cache_read": 0,
+      "cache_write": 0,
+      "web_searches": 0,
+      "found": 0,
+      "cost_usd": 0.0217,
+      "note": ""
+    },
+    {
+      "ts": 1797150974471,
+      "mission": "Громада №1",
+      "model": "claude-sonnet-5",
+      "input_tokens": 8,
+      "output_tokens": 4960,
+      "cache_read": 68395,
+      "cache_write": 39121,
+      "web_searches": 4,
+      "found": 2,
+      "cost_usd": 0.2011,
+      "note": "",
+      "effort": "medium"
+    },
+    {
       "ts": 1797117588256,
       "mission": "istoriya:hist:магдебурзьке-право-1564",
       "model": "claude-opus-5",
@@ -810,38 +837,12 @@
       "found": 1,
       "cost_usd": 0.0082,
       "note": ""
-    },
-    {
-      "ts": 1794845927770,
-      "mission": "holiday:🇺🇦 День Гідності та Свободи",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 540,
-      "cache_read": 0,
-      "cache_write": 1139,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0083,
-      "note": ""
-    },
-    {
-      "ts": 1794845915629,
-      "mission": "holiday:⛪ Введення в храм Пресвятої ",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 432,
-      "cache_read": 0,
-      "cache_write": 1122,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0071,
-      "note": ""
     }
   ],
   "totals": {
-    "cost_usd": 23.3817,
-    "runs": 395,
-    "web_searches": 328
+    "cost_usd": 23.6045,
+    "runs": 397,
+    "web_searches": 332
   },
   "months": {
     "2026-07": {
@@ -873,26 +874,26 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 0.8847,
-      "runs": 29,
-      "web_searches": 14,
-      "fair_usd": 0.8847
+      "cost_usd": 1.1075,
+      "runs": 31,
+      "web_searches": 18,
+      "fair_usd": 1.1075
     }
   },
-  "updated_ts": 1797117588256,
+  "updated_ts": 1797150976308,
   "agent_status": {
     "стан": "працює",
     "причина": "",
     "відновиться": "",
-    "ts": 1797104452412,
-    "витрачено_міс": 0.812,
+    "ts": 1797150975474,
+    "витрачено_міс": 1.0858,
     "стеля_міс": 8.0
   },
   "agents_state": {
     "news": {
-      "стан": "стоїть",
-      "причина": "у кабінеті ≥10 чернеток — вичитай або видали, тоді агент продовжить",
-      "ts": 1797045790339
+      "стан": "працює",
+      "причина": "",
+      "ts": 1797150975473
     },
     "holiday": {
       "стан": "працює",
