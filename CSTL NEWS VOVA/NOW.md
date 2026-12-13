@@ -9,37 +9,30 @@
 > 🤖 **Блок нижче генерує `scripts/now_update.mjs`. Руками не правити** —
 > при наступному прогоні правку зітре. Проза під блоком не чіпається ніколи.
 
-**Зріз на:** 2026-12-12 22:23 UTC
+**Зріз на:** 2026-12-13 15:13 UTC
 
 | поле | значення |
 |---|---|
 | гілка | `claude/eloquent-allen-7j708m` |
-| останній коміт людини | `32f43d500` 12.12 22:19 — merge origin/main |
+| останній коміт людини | `8b8ca0bb7` 13.12 14:22 — Merge remote-tracking branch 'origin/main' into claude/eloquent-allen-7j708m |
 | `CACHE_NAME` (з `sw.js`) | `cstl-20261213-0022` |
-| останній PR у `main` | #1311 |
+| останній PR у `main` | #1312 |
 | стендів на диску | 201 |
-| незакомічених файлів | 6 ⚠️ |
-| журнал за 2026-12-12 | **НЕМАЄ** ⚠️ |
+| незакомічених файлів | 1 ⚠️ |
+| журнал за 2026-12-13 | **НЕМАЄ** ⚠️ |
 | потік `/byyou` | done — потік не названо |
 
 **Не доїхало в `main`** (чесна мірка — `diff` на дві крапки):
 
-- `CSTL NEWS VOVA/NOW.md`
-- `CSTL NEWS VOVA/docs/KREATYVY_ZAPUSKU.md`
-- `_session-log/vova-2026-12-11b.md`
-- `launch/creatives-zyma/gen_apple.py`
-- `launch/creatives-zyma/generator.py`
-- `launch/creatives-zyma/logo_med.png`
-- `launch/creatives-zyma/render.js`
-- `launch/creatives-zyma/render2.js`
+- ✅ нічого. Уся робота гілки вже в `main`.
 
 **Останні кроки (без автокомітів парсерів):**
 
-- `32f43d500` 12.12 22:19 — merge origin/main
-- `a674c522d` 12.12 22:16 — cms: статті кабінету у стрічку 12.12 22:16 UTC
-- `e23dcfd5b` 12.12 19:40 — ai(news): памʼять+чернетки+витрати 12.12 19:40 UTC
-- `51f171c96` 12.12 08:59 — creatives: нові екрани на слайдах 2, 3, 6
-- `a81205346` 12.12 03:23 — ai(news): памʼять+чернетки+витрати 12.12 03:23 UTC
+- `8b8ca0bb7` 13.12 14:22 — Merge remote-tracking branch 'origin/main' into claude/eloquent-allen-7j708m
+- `825af23ca` 13.12 08:36 — ai(news): памʼять+чернетки+витрати 13.12 08:36 UTC
+- `12d151e66` 12.12 22:38 — ai(editor): свята-чернетки 12.12 22:38 UTC
+- `cd69777be` 12.12 22:24 — docs: 201 стенд (news-hero)
+- `16309b314` 12.12 22:23 — Merge remote-tracking branch 'origin/main' into claude/eloquent-allen-7j708m
 
 <!-- AUTO:END -->
 
