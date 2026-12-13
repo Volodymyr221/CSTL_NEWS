@@ -37,6 +37,7 @@ import { startAutoCarousel } from '../core/auto-carousel.js';
 // стара стрічка плиток дописувала мітку розділу на КОЖНУ картку, бо в одному
 // вікні лежали новини з різних розділів. Тепер сторінка = один розділ, і його
 // назву каже шапка секції — мітка на картці повторювала б її втретє.
+import { heroOf as heroOfRule } from '../core/news-hero.js';
 import { ensureNewsLoaded, newsCardsHtml, openArticle, NEWS_GEO_GROUPS, articlesOfGroup, countNewCommunity, markArticleSeen, newsLoadFailed, handleImgError, pastAnnounce } from './news.js';
 import { openNewsHub } from './news-hub.js';   // повноекранний хаб новин (шар поверх Громади)
 import { openModal } from '../core/modal.js';
@@ -1662,9 +1663,9 @@ let _stopNewsCarousel = null;
 // 🔴 07.11 — МИНУЛИЙ АНОНС НЕ ВІДКРИВАЄ ВІДЖЕТ. Велика картка — перше, що бачить
 // людина на Громаді; анонс події, яка вже минула, туди не ставимо (його позначку
 // «📅 Відбулося…» видно в рядку нижче — він не прихований, лише не головний).
+// 🔴 12.12 — правило героя винесено в `core/news-hero.js` (свіжість > фото).
 function heroOf(list) {
-  const свіжі = list.filter(a => !pastAnnounce(a));
-  return свіжі.find(a => a.image) || свіжі[0] || list.find(a => a.image) || list[0];
+  return heroOfRule(list, pastAnnounce);
 }
 
 // Сторінка каруселі = одна категорія: велика картка + до двох тихих рядків.
