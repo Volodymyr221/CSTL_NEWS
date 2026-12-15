@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "ts": 1797305417775,
+      "mission": "olyka:event:олицька-міська-рада-здійснює",
+      "model": "claude-opus-5",
+      "input_tokens": 6131,
+      "output_tokens": 434,
+      "cache_read": 0,
+      "cache_write": 0,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0415,
+      "note": "Подія в громаді: Олицька міська рада здійснює пошук кандидатів у присяжні Ківерц"
+    },
+    {
       "ts": 1797301830320,
       "mission": "holiday:⛪ Різдво за старим стилем (У",
       "model": "claude-sonnet-5",
@@ -823,24 +836,11 @@
       "found": 1,
       "cost_usd": 0.0079,
       "note": ""
-    },
-    {
-      "ts": 1795017325217,
-      "mission": "holiday:🇺🇦 День Гідності та Свободи",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 462,
-      "cache_read": 0,
-      "cache_write": 1139,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0075,
-      "note": ""
     }
   ],
   "totals": {
-    "cost_usd": 23.6882,
-    "runs": 407,
+    "cost_usd": 23.7297,
+    "runs": 408,
     "web_searches": 332
   },
   "months": {
@@ -873,13 +873,13 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 1.1912,
-      "runs": 41,
+      "cost_usd": 1.2327,
+      "runs": 42,
       "web_searches": 18,
-      "fair_usd": 1.1912
+      "fair_usd": 1.2327
     }
   },
-  "updated_ts": 1797301830320,
+  "updated_ts": 1797305417775,
   "agent_status": {
     "стан": "працює",
     "причина": "",
@@ -900,9 +900,9 @@
       "ts": 1797033125532
     },
     "olyka": {
-      "стан": "стоїть",
-      "причина": "теми вичерпано — потрібні нові факти (editor/plans)",
-      "ts": 1797201997532
+      "стан": "працює",
+      "причина": "остання чернетка: Подія в громаді: Олицька міська рада здійснює пошук кандидатів у присяжні Ківерц",
+      "ts": 1797305418484
     },
     "istoriya": {
       "стан": "працює",
