@@ -34,6 +34,20 @@
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <title>Громада</title>
+  <!-- Превʼю посилання у Viber / Telegram / Facebook (Open Graph). Адреси
+       АБСОЛЮТНІ: месенджер не знає, від якої сторінки рахувати відносний шлях.
+       Переїзд домену → міняти й тут, і в install.html. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Громада">
+  <meta property="og:title" content="Громада — застосунок Олицької громади">
+  <meta property="og:description" content="Новини, автобуси, оголошення і спільноти — в одному застосунку">
+  <meta property="og:url" content="https://castlelife.org/">
+  <meta property="og:image" content="https://castlelife.org/icons/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Громада — новини, автобуси, оголошення і спільноти">
+  <meta property="og:locale" content="uk_UA">
+  <meta name="twitter:card" content="summary_large_image">
   <!-- 🔴 24.09 — ЗІБРАНІ Й МІНІФІКОВАНІ СТИЛІ, а не ланцюг із 22 `@import`.
        Заміряно: 361 КБ gzip сирого тексту → 53 КБ. Шість із семи кілобайтів,
        які качав житель, були коментарями для розробника.

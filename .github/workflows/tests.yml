@@ -103,6 +103,9 @@ jobs:
           python3 scripts/test_agent_state.py
           # 11.12 — київський час знає про зимовий/літній (5 перевірок).
           python3 scripts/test_kyiv_time.py
+          # 16.12 — парсер сайту громади впізнає верстку (`.one_news`, запасний
+          # рівень за адресою, повний текст із `#main_content`; 16 перевірок).
+          python3 scripts/test_gromada_layout.py
           # ℹ️ `test_vopas_access.py` живе у власному воркфлові `test-vopas.yml`,
           # а `test_worker.py` вимагає адресу проксі аргументом — це ручний
           # інструмент, не сторож. Обидва тут навмисно відсутні.

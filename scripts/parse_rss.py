@@ -1497,6 +1497,11 @@ def fetch_rss(url: str) -> tuple:
 
 # CSS-селектори блоку тексту статті для кожного домену
 ARTICLE_SELECTORS: dict[str, list[str]] = {
+    # 🔴 16.12 — сторінка новини сайту громади: тіло прямо в `<main id=
+    # "main_content">`, часто ОДНИМ абзацом. Запасний витяг `<main>` не розглядає
+    # і хоче ≥2 `<p>`, тож без цього рядка повний текст не брався зовсім.
+    # Через Worker домен інший — `#main_content` дописано і в його рядок нижче.
+    "olytska-gromada.gov.ua": ["#main_content"],
     "volynpost.com": [
         ".field-name-body .field-item",
         ".field-item",
@@ -1552,6 +1557,7 @@ ARTICLE_SELECTORS: dict[str, list[str]] = {
         ".item-page .article-fulltext",
         ".intro-text",
         ".item-page",
+        "#main_content",   # 🆕 16.12 — нова верстка сайту громади (див. вище)
     ],
 }
 
@@ -3248,8 +3254,11 @@ def parse_gromada_source(source: dict, seen_urls: set, seen_by_section: dict) ->
     # тому два рівні вище давали нуль; а загальний запасний шлях нижче дивився
     # лише перші 50 посилань, і їх цілком зʼїдало меню сайту (194 посилання на
     # сторінці). Звідси «0 кандидатів» за ВЕСЬ час існування джерела.
+    # 🔴 16.12 — САЙТ ПЕРЕЙМЕНУВАВ КАРТКУ: `.one_news_col` → `.one_news` (знято
+    # тимчасовим зондом через Worker). З 17.11 через це знову «0 кандидатів», і
+    # розділ «Громада» жив на 3 статтях за тиждень. Беремо обидві назви.
     if not candidates:
-        for item in soup.select(".one_news_col")[:25]:
+        for item in soup.select(".one_news_col, .one_news")[:25]:
             t = item.select_one(".news_title")
             a = ((t.find("a", href=True) if t else None)
                  or item.select_one(".news_read_more a[href]")
@@ -3261,11 +3270,46 @@ def parse_gromada_source(source: dict, seen_urls: set, seen_by_section: dict) ->
                     href = GROMADA_BASE + ("" if href.startswith("/") else "/") + href
                 candidates.append((href, title, item))
     if candidates and not рівень:
-        рівень = "one_news_col"
+        рівень = "one_news"
+
+    # 🔑 16.12 — РІВЕНЬ ЗА ФОРМОЮ АДРЕСИ, А НЕ ЗА КЛАСОМ. Клас картки сайт міняв
+    # уже двічі (05.10, 17.11), а адреса новини `/news/<10 цифр>/` за весь час не
+    # мінялась — на ній уже тримається дата (`_GROMADA_TS_RE`). Шукаємо лише в
+    # `#main_content`: меню сайту має 300+ посилань і зʼїло б будь-який ліміт.
+    if not candidates:
+        main = soup.find(id="main_content") or soup
+        # На одну новину ведуть ДВА посилання: картинка (без тексту, короткий
+        # `title`) і заголовок. Беремо найдовший текст — це і є заголовок.
+        за_адресою: dict = {}
+        for a in main.find_all("a", href=True):
+            href = a["href"]
+            if not _GROMADA_TS_RE.search(href):
+                continue
+            if not href.startswith("http"):
+                href = GROMADA_BASE + ("" if href.startswith("/") else "/") + href
+            title = a.get_text(" ", strip=True) or (a.get("title") or "").strip()
+            було = за_адресою.get(href)
+            if було is None or len(title) > len(було[0]):
+                за_адресою[href] = (title, a)
+        for href, (title, a) in list(за_адресою.items())[:25]:
+            if len(title) < 10:
+                continue
+            # Контейнер — найближчий предок, у якому вже є дата: там же й фото.
+            box = a.parent
+            for _ in range(4):
+                if box is None or box.parent is None or box is main:
+                    break
+                if box.find(class_=re.compile(r"date", re.I)):
+                    break
+                box = box.parent
+            candidates.append((href, title, box or a.parent))
+    if candidates and not рівень:
+        рівень = "адреси /news/"
 
     # Загальний fallback — будь-які посилання що ведуть на статті
+    # 16.12: лише в `#main_content` — по всій сторінці перші 50 посилань це меню.
     if not candidates:
-        for a in soup.select("a[href]")[:50]:
+        for a in (soup.find(id="main_content") or soup).select("a[href]")[:50]:
             href = a["href"]
             text = a.get_text(strip=True)
             if len(text) > 25 and any(
@@ -3293,11 +3337,14 @@ def parse_gromada_source(source: dict, seen_urls: set, seen_by_section: dict) ->
         try:
             import collections
             print(f"    🔬 <title>: {(soup.title.get_text(strip=True) if soup.title else '—')[:90]}")
-            довгі = [(a["href"], a.get_text(" ", strip=True)) for a in soup.select("a[href]")
+            # 16.12: лише з `#main_content` — по всій сторінці перші 15 довгих
+            # посилань завжди були пунктами МЕНЮ, і розбір не показував нічого.
+            зона = soup.find(id="main_content") or soup
+            довгі = [(a["href"], a.get_text(" ", strip=True)) for a in zona.select("a[href]")
                      if len(a.get_text(" ", strip=True)) > 25][:15]
             for href, text in довгі:
                 print(f"    🔬 a: {href[:90]} | {text[:70]}")
-            класи = collections.Counter(c for el in soup.find_all(class_=True)
+            класи = collections.Counter(c for el in зона.find_all(class_=True)
                                         for c in el.get("class", []))
             print("    🔬 класи: " + ", ".join(f"{c}×{n}" for c, n in класи.most_common(25)))
         except Exception as e:
@@ -3344,10 +3391,15 @@ def parse_gromada_source(source: dict, seen_urls: set, seen_by_section: dict) ->
         # Зображення
         image = None
         img_el = container.find("img") if hasattr(container, "find") else None
-        if img_el:
-            src = img_el.get("src") or img_el.get("data-src") or ""
-            if src and any(ext in src.lower() for ext in [".jpg", ".jpeg", ".png", ".webp"]):
-                image = src if src.startswith("http") else GROMADA_BASE + src
+        src = (img_el.get("src") or img_el.get("data-src") or "") if img_el else ""
+        # 🆕 16.12 — сторінка «Оголошення» малює фото ФОНОМ (`style="background-
+        # image: url(...)"` на `a.news_img`), тега `<img>` там немає взагалі.
+        if not src and hasattr(container, "find"):
+            bg = container.find(style=re.compile(r"background-image", re.I))
+            m = re.search(r"url\(['\"]?([^'\")]+)", bg.get("style", "")) if bg else None
+            src = m.group(1).strip() if m else ""
+        if src and any(ext in src.lower() for ext in [".jpg", ".jpeg", ".png", ".webp"]):
+            image = src if src.startswith("http") else GROMADA_BASE + src
 
         category = detect_category(title, excerpt)
         entry_type = classify_entry(title, excerpt + " " + content)
