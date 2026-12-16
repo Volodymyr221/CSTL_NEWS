@@ -1,4 +1,4 @@
-# ТИМЧАСОВИЙ (16.12): знімає HTML стрічки новин сайту громади через Worker,
+# ТИМЧАСОВИЙ (16.12, v2): знімає HTML стрічки новин сайту громади через Worker,
 # щоб переписати селектори парсера. Видалити після фіксу; у main не мерджити.
 name: Probe gromada HTML
 on:
@@ -19,8 +19,36 @@ jobs:
           URL=$(grep -oE 'href="[^"]*/news/1[0-9]{9}/"' news.html | head -1 | cut -d'"' -f2)
           echo "first news: $URL"
           if [ -n "$URL" ]; then curl -sS -A "$UA" "$P/?path=$(echo "$URL" | sed -E 's#https?://[^/]+##')" -o article.html; fi
-      - uses: actions/upload-artifact@v4
-        with:
-          name: gromada-html
-          path: '*.html'
-          retention-days: 3
+          pip install -q beautifulsoup4
+          python3 - <<'PY'
+          import re
+          from bs4 import BeautifulSoup
+          for f in ['news.html','ogol.html']:
+              s=BeautifulSoup(open(f,encoding='utf-8',errors='replace').read(),'html.parser')
+              print('=====',f)
+              mc=s.select_one('#main_content') or s.find(id='main_content')
+              print('main_content:', mc.name if mc else None, mc.get('class') if mc else None)
+              links=[a for a in s.select('a[href]') if re.search(r'/news/1\d{9}/|-\d\d-\d\d-\d\d-\d\d-\d\d-\d{4}/',a['href'])]
+              print('dated links:',len(links))
+              seen=set()
+              for a in links:
+                  if a['href'] in seen: continue
+                  seen.add(a['href'])
+                  ch=[]; q=a
+                  for _ in range(5):
+                      q=q.parent; ch.append(q.name+'.'+'.'.join(q.get('class') or []))
+                  print(a['href'][:100],'|',a.get_text(' ',strip=True)[:60],'|',' < '.join(ch))
+                  if len(seen)>=40: break
+              if mc:
+                  print('--- main_content html (6000) ---')
+                  print(str(mc)[:6000])
+          PY
+          python3 - <<'PY'
+          from bs4 import BeautifulSoup
+          import os
+          if os.path.exists('article.html'):
+              s=BeautifulSoup(open('article.html',encoding='utf-8',errors='replace').read(),'html.parser')
+              mc=s.find(id='main_content')
+              print('===== article main_content (4000) =====')
+              print(str(mc)[:4000] if mc else 'none')
+          PY
