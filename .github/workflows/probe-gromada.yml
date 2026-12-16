@@ -1,0 +1,26 @@
+# ТИМЧАСОВИЙ (16.12): знімає HTML стрічки новин сайту громади через Worker,
+# щоб переписати селектори парсера. Видалити після фіксу; у main не мерджити.
+name: Probe gromada HTML
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['.github/workflows/probe-gromada.yml']
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36'
+          P=https://cstl-proxy.volodymyrshevchuk19.workers.dev
+          curl -sS -A "$UA" "$P/?path=/news/" -o news.html
+          curl -sS -A "$UA" "$P/?path=/ogoloshennya-11-12-45-18-02-2021/" -o ogol.html
+          wc -c *.html
+          URL=$(grep -oE 'href="[^"]*/news/1[0-9]{9}/"' news.html | head -1 | cut -d'"' -f2)
+          echo "first news: $URL"
+          if [ -n "$URL" ]; then curl -sS -A "$UA" "$P/?path=$(echo "$URL" | sed -E 's#https?://[^/]+##')" -o article.html; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gromada-html
+          path: '*.html'
+          retention-days: 3
