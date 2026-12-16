@@ -150,12 +150,27 @@ jobs:
           # браузер не вантажиться (звірено грепом index.html/admin.html/sw.js —
           # лише коментарі); `backup/`, `plans/`, `cloudflare/`, `CLAUDE.md`,
           # `build.js` — робочі файли репозиторію.
-          # 🛑 `transport-site/` НЕ прибираємо свідомо: це окрема маленька
-          # сторінка, і на неї можуть уже вести посилання — вага 56 КБ того не варта.
+          # 🔴 16.12 — ПЕРЕД ЗАПУСКОМ ПРИБРАНО ЗАЙВЕ З ПУБЛІЧНОГО ДОСТУПУ (рішення
+          # Вови «Прибрати зайве з сайту»; звіт `docs/PROHALYNY_ZAPUSKU_2026-12-16.md`).
+          # Кожен пункт звірено грепом: index.html, admin.html, sw.js, src/, стилі
+          # і серверні функції жодного з них не читають.
+          #   transport-site/ — чужий сайт «ВантажХаб» на домені громади (рішення
+          #                     28.09 «лишити» скасовано: на запуску він шкодить довірі)
+          #   editor/ · launch/ · security/ — код і підказки агентів, план кампанії, CSP-чернетка
+          #   market.html · courier.html — прототипи «тест»; на проді й так мертві:
+          #                     імпортують ./src/…, а src/ видаляється рядком нижче
+          #   data/* (8 файлів) — памʼять і стан агентів, сирі зліпки VOPAS
+          # 🛑 `data/ai_spend.json` ЛИШАЄТЬСЯ: його читає розділ «Витрати AI» в admin.html.
           rm -rf node_modules tests shots docs scripts supabase _session-log \
                  "CSTL NEWS VOVA" .github .agents .claude vendor/openmontage launch-film \
-                 src backup plans cloudflare
-          rm -f bundle.js.map CLAUDE.md build.js
+                 src backup plans cloudflare \
+                 transport-site editor launch security
+          rm -f bundle.js.map CLAUDE.md build.js \
+                README.md skills-lock.json package.json package-lock.json \
+                market.html courier.html v3-question.png v4-question.png \
+                data/hromada_memory.json data/ceo_spend.json data/olyka_agent_state.json \
+                data/vopas-fetched.json data/route-stops.json data/route-stops.v1.json \
+                data/olyka-stories.json data/olyka-photos.json
           # 🔴 07.08 — ІМʼЯ ЗМІННОЇ ТІЛЬКИ ЛАТИНИЦЕЮ. Тут стояло `РОЗМІР=…`, і
           # саме цей рядок поклав деплой на 20 годин: 24 прогони поспіль (#3839…
           # #3862) падали з `exit 127`, останній успішний був #3838 о 15:41 06.08.
