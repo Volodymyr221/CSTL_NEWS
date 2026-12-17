@@ -1,6 +1,33 @@
 {
   "runs": [
     {
+      "ts": 1797466086824,
+      "mission": "Громада:dedup",
+      "model": "claude-sonnet-5",
+      "input_tokens": 10764,
+      "output_tokens": 12,
+      "cache_read": 0,
+      "cache_write": 0,
+      "web_searches": 0,
+      "found": 0,
+      "cost_usd": 0.0216,
+      "note": ""
+    },
+    {
+      "ts": 1797466085018,
+      "mission": "Громада №1",
+      "model": "claude-sonnet-5",
+      "input_tokens": 6,
+      "output_tokens": 5616,
+      "cache_read": 35969,
+      "cache_write": 34732,
+      "web_searches": 4,
+      "found": 2,
+      "cost_usd": 0.1902,
+      "note": "",
+      "effort": "medium"
+    },
+    {
       "ts": 1797444019656,
       "mission": "Громада:dedup",
       "model": "claude-sonnet-5",
@@ -783,42 +810,12 @@
       "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
       "suspect_usd": 0.0
-    },
-    {
-      "ts": 1795838090637,
-      "mission": "Громада №1",
-      "model": "claude-sonnet-5",
-      "input_tokens": 0,
-      "output_tokens": 0,
-      "cache_read": 0,
-      "cache_write": 0,
-      "web_searches": 0,
-      "found": 0,
-      "cost_usd": 0.0,
-      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
-      "effort": "medium",
-      "suspect_usd": 0.0
-    },
-    {
-      "ts": 1795747885519,
-      "mission": "Громада №1",
-      "model": "claude-sonnet-5",
-      "input_tokens": 0,
-      "output_tokens": 0,
-      "cache_read": 0,
-      "cache_write": 0,
-      "web_searches": 0,
-      "found": 0,
-      "cost_usd": 0.0,
-      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
-      "effort": "medium",
-      "suspect_usd": 0.0
     }
   ],
   "totals": {
-    "cost_usd": 24.1192,
-    "runs": 422,
-    "web_searches": 336
+    "cost_usd": 24.331,
+    "runs": 424,
+    "web_searches": 340
   },
   "months": {
     "2026-07": {
@@ -850,19 +847,19 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 1.6222,
-      "runs": 56,
-      "web_searches": 22,
-      "fair_usd": 1.6222
+      "cost_usd": 1.834,
+      "runs": 58,
+      "web_searches": 26,
+      "fair_usd": 1.834
     }
   },
-  "updated_ts": 1797444019656,
+  "updated_ts": 1797466086824,
   "agent_status": {
     "стан": "працює",
     "причина": "",
     "відновиться": "",
-    "ts": 1797444018920,
-    "витрачено_міс": 1.6001,
+    "ts": 1797466086021,
+    "витрачено_міс": 1.8124,
     "стеля_міс": 8.0
   },
   "agents_state": {
