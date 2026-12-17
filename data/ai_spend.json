@@ -1,6 +1,71 @@
 {
   "runs": [
     {
+      "ts": 1797514846403,
+      "mission": "holiday:⛪ Різдво за старим стилем (У",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 469,
+      "cache_read": 0,
+      "cache_write": 1231,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0078,
+      "note": ""
+    },
+    {
+      "ts": 1797514835642,
+      "mission": "holiday:⛪ Богоявлення (Водохреще, Йо",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 480,
+      "cache_read": 0,
+      "cache_write": 1282,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.008,
+      "note": ""
+    },
+    {
+      "ts": 1797514825477,
+      "mission": "holiday:🇺🇦 Новий рік",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 451,
+      "cache_read": 0,
+      "cache_write": 1238,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0076,
+      "note": ""
+    },
+    {
+      "ts": 1797514815120,
+      "mission": "holiday:🇺🇦 Різдво Христове",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 465,
+      "cache_read": 0,
+      "cache_write": 1291,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0079,
+      "note": ""
+    },
+    {
+      "ts": 1797514804759,
+      "mission": "holiday:⛪ Святвечір (Надвечір'я Різд",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 491,
+      "cache_read": 0,
+      "cache_write": 1299,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0082,
+      "note": ""
+    },
+    {
       "ts": 1797466086824,
       "mission": "Громада:dedup",
       "model": "claude-sonnet-5",
@@ -735,86 +800,11 @@
       "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
       "effort": "medium",
       "suspect_usd": 0.0
-    },
-    {
-      "ts": 1796321431013,
-      "mission": "Громада №1",
-      "model": "claude-sonnet-5",
-      "input_tokens": 0,
-      "output_tokens": 0,
-      "cache_read": 0,
-      "cache_write": 0,
-      "web_searches": 0,
-      "found": 0,
-      "cost_usd": 0.0,
-      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
-      "effort": "medium",
-      "suspect_usd": 0.0
-    },
-    {
-      "ts": 1796227628936,
-      "mission": "Громада №1",
-      "model": "claude-sonnet-5",
-      "input_tokens": 0,
-      "output_tokens": 0,
-      "cache_read": 0,
-      "cache_write": 0,
-      "web_searches": 0,
-      "found": 0,
-      "cost_usd": 0.0,
-      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
-      "effort": "medium",
-      "suspect_usd": 0.0
-    },
-    {
-      "ts": 1796090806911,
-      "mission": "Громада №1",
-      "model": "claude-sonnet-5",
-      "input_tokens": 0,
-      "output_tokens": 0,
-      "cache_read": 0,
-      "cache_write": 0,
-      "web_searches": 0,
-      "found": 0,
-      "cost_usd": 0.0,
-      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
-      "effort": "medium",
-      "suspect_usd": 0.0
-    },
-    {
-      "ts": 1796002019351,
-      "mission": "Громада №1",
-      "model": "claude-sonnet-5",
-      "input_tokens": 0,
-      "output_tokens": 0,
-      "cache_read": 0,
-      "cache_write": 0,
-      "web_searches": 0,
-      "found": 0,
-      "cost_usd": 0.0,
-      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
-      "effort": "medium",
-      "suspect_usd": 0.0
-    },
-    {
-      "ts": 1795917931656,
-      "mission": "Громада №1",
-      "model": "claude-sonnet-5",
-      "input_tokens": 0,
-      "output_tokens": 0,
-      "cache_read": 0,
-      "cache_write": 0,
-      "web_searches": 0,
-      "found": 0,
-      "cost_usd": 0.0,
-      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
-      "effort": "medium",
-      "suspect_usd": 0.0
     }
   ],
   "totals": {
-    "cost_usd": 24.331,
-    "runs": 424,
+    "cost_usd": 24.3705,
+    "runs": 429,
     "web_searches": 340
   },
   "months": {
@@ -847,13 +837,13 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 1.834,
-      "runs": 58,
+      "cost_usd": 1.8735,
+      "runs": 63,
       "web_searches": 26,
-      "fair_usd": 1.834
+      "fair_usd": 1.8735
     }
   },
-  "updated_ts": 1797466086824,
+  "updated_ts": 1797514846403,
   "agent_status": {
     "стан": "працює",
     "причина": "",
