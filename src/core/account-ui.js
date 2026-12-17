@@ -181,7 +181,7 @@ function openJoin(reason) {
   // ── Крок 1: вибір способу ──
   function stepStart() {
     body.innerHTML = `
-      <div class="acc-emoji">👤</div>
+      <div class="acc-emoji" aria-hidden="true">${ICONS.user}</div>
       <h2 class="acc-title">Приєднайтесь до громади</h2>
       <p class="acc-sub">${sub}</p>
       <button class="acc-google" type="button" data-go="google">
@@ -207,7 +207,7 @@ function openJoin(reason) {
   // людина мусила б скасовувати руками при кожному вході.
   function stepEmail() {
     body.innerHTML = `
-      <div class="acc-emoji">✉️</div>
+      <div class="acc-emoji" aria-hidden="true">${ICONS.mail}</div>
       <h2 class="acc-title">Вхід поштою</h2>
       <p class="acc-sub">Надішлемо код на вашу адресу. Пароль вигадувати не треба.</p>
       <input class="acc-input" type="email" inputmode="email" autocomplete="email"
@@ -260,7 +260,7 @@ function openJoin(reason) {
   // із листа над клавіатурою, і людина вводить його одним тапом.
   function stepCode(waitLeft = 60) {
     body.innerHTML = `
-      <div class="acc-emoji">🔑</div>
+      <div class="acc-emoji" aria-hidden="true">${ICONS.lock}</div>
       <h2 class="acc-title">Введіть код</h2>
       <p class="acc-sub">Надіслали код на <b>${escapeHtml(addr)}</b> — ${OTP_LENGTH} цифр.<br>
         Лист іде до хвилини — гляньте й теку «Спам».</p>
