@@ -9,38 +9,30 @@
 > 🤖 **Блок нижче генерує `scripts/now_update.mjs`. Руками не правити** —
 > при наступному прогоні правку зітре. Проза під блоком не чіпається ніколи.
 
-**Зріз на:** 2026-12-17 21:33 UTC
+**Зріз на:** 2026-12-17 21:39 UTC
 
 | поле | значення |
 |---|---|
 | гілка | `claude/eloquent-allen-7j708m` |
-| останній коміт людини | `0808e427f` 17.12 21:18 — feat: будильник автобусів і синку + одне прохання гостю за раз |
+| останній коміт людини | `f83079dd7` 17.12 21:39 — Merge remote-tracking branch 'origin/main' into claude/eloquent-allen-7j708m |
 | `CACHE_NAME` (з `sw.js`) | `cstl-20261217-2257` |
-| останній PR у `main` | не видно в останніх комітах |
+| останній PR у `main` | #1317 |
 | стендів на диску | 201 |
-| незакомічених файлів | 0 ✅ |
+| незакомічених файлів | 1 ⚠️ |
 | журнал за 2026-12-17 | **НЕМАЄ** ⚠️ |
 | потік `/byyou` | done — потік не названо |
 
 **Не доїхало в `main`** (чесна мірка — `diff` на дві крапки):
 
-- `CSTL NEWS VOVA/NOW.md`
-- `CSTL NEWS VOVA/docs/PROHALYNY_ZAPUSKU_2026-12-16.md`
-- `_session-log/vova-2026-12-11b.md`
-- `bundle.js`
-- `src/core/account-ui.js`
-- `src/core/install-banner.js`
-- `style.min.css`
-- `style/account.css`
-- …ще 4 (повністю — `git diff --name-only origin/main..HEAD`)
+- ✅ нічого. Уся робота гілки вже в `main`.
 
 **Останні кроки (без автокомітів парсерів):**
 
-- `0808e427f` 17.12 21:18 — feat: будильник автобусів і синку + одне прохання гостю за раз
-- `83accf42e` 16.12 11:27 — docs: прибирання сайту задеплоєно (#1315)
-- `18df8eb50` 16.12 11:27 — Merge remote-tracking branch 'origin/main' into claude/eloquent-allen-7j708m
-- `ac78f95c6` 16.12 11:26 — Прибрати з публічного сайту зайве перед запуском (#1315)
-- `3cd9134ad` 16.12 11:25 — ci(deploy): прибрати з публічного сайту зайве перед запуском
+- `f83079dd7` 17.12 21:39 — Merge remote-tracking branch 'origin/main' into claude/eloquent-allen-7j708m
+- `34979f115` 17.12 21:38 — ci(functions): --yes для нової Supabase CLI (#1317)
+- `ffcfa7eb4` 17.12 21:38 — ci(functions): --yes для нової Supabase CLI
+- `6624a351f` 17.12 21:37 — docs: журнал деплою #1316
+- `c3e34a1f5` 17.12 21:36 — Merge remote-tracking branch 'origin/main' into claude/eloquent-allen-7j708m
 
 <!-- AUTO:END -->
 
