@@ -113,7 +113,7 @@ function уЧергу(показати, затримка) {
     () => setTimeout(далі, ПАУЗА_ПІСЛЯ_ЗГОДИ), { once: true });
 }
 
-function showBanner(iosMode) {
+function showBanner(iosMode, повтор = false) {
   if (isStandalone() || snoozed() || document.querySelector('.pwa-cta')) return;
 
   // 🔴 ЗАТЕМНЕННЯ (рішення Вови 29.08). Його діагноз був точний: «воно зливається
@@ -146,7 +146,15 @@ function showBanner(iosMode) {
 
   // Одне місце, що прибирає ОБИДВА елементи. Доти кожен вихід кликав `el.remove()`
   // сам, і додавання шару означало б чотири місця, де його можна забути.
-  const прибрати = () => { el.remove(); шар.remove(); };
+  // 🔴 17.12 — БАНЕР ПОСТУПАЄТЬСЯ МІСЦЕМ. Черга вище стереже лише ПОЧАТОК показу:
+  // якщо вікно (вхід, стаття, аркуш) відкривається, коли банер уже на екрані,
+  // людина бачила два прохання одночасно — аудит 11.12, знімки 56–58 («Приєднайтесь
+  // до громади» під «Встанови на екран»). Відтворено 17.12 живим браузером.
+  // ➡️ Тепер банер тихо зникає, щойно екран зайнятий, і повертається, коли той
+  // звільниться. Це НЕ відмова людини: «нагадати пізніше» не ставиться і показ
+  // удруге не лічиться — інакше чуже вікно зʼїдало б ліміт показів.
+  let поступитись = null;
+  const прибрати = () => { if (поступитись) поступитись.disconnect(); el.remove(); шар.remove(); };
   const відмовитись = () => { snooze(); забутиПокази(); прибрати(); };
 
   el.querySelector('.pwa-cta-x').addEventListener('click', відмовитись);
@@ -175,7 +183,13 @@ function showBanner(iosMode) {
 
   document.body.appendChild(шар);
   document.body.appendChild(el);
-  порахуватиПоказ();
+  if (!повтор) порахуватиПоказ();
+  поступитись = new MutationObserver(() => {
+    if (!екранЗайнятий()) return;
+    прибрати();
+    колиЕкранВільний(() => showBanner(iosMode, true));
+  });
+  поступитись.observe(document.body, { attributes: true, attributeFilter: ['class'] });
   requestAnimationFrame(() => {
     шар.classList.add('notice-scrim--in');
     el.classList.add('pwa-cta--in');

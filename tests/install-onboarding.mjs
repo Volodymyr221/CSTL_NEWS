@@ -305,6 +305,38 @@ const видно = (page, с) => page.evaluate(s => !!document.querySelector(s),
   await ctx.close();
 }
 
+// ── СЦЕНА: БАНЕР УЖЕ НА ЕКРАНІ, І ВІДКРИВАЄТЬСЯ ВІКНО (17.12) ─────────────────
+// Аудит 11.12 (знімки 56–58): «Приєднайтесь до громади» під «Встанови на екран».
+// Черга стерегла лише ПОЧАТОК показу. Тепер банер поступається місцем.
+{
+  const { ctx, page } = await відкрити(UA_SAFARI);
+  await page.waitForTimeout(1500);
+  await page.click('.consent-accept');
+  await page.waitForTimeout(6500);
+  ok('контроль сцени: банер показався', await видно(page, '.pwa-cta'));
+  const показиДо = await page.evaluate(() => JSON.stringify(Object.entries(localStorage)
+    .filter(([k]) => /install/.test(k))));
+  // Справжній вхід, тим самим шляхом, що й гейт `requireAuth`.
+  await page.evaluate(() => document.dispatchEvent(new CustomEvent('cstl-need-login',
+    { detail: { actionLabel: 'тест' } })));
+  await page.waitForTimeout(600);
+  ok('🔴 відкрився вхід — банер «Встанови» зник (одне прохання за раз)',
+     (await видно(page, '.app-modal')) && !(await видно(page, '.pwa-cta')),
+     'на екрані обидва прохання');
+  ok('🛑 і затемнення банера теж',
+     !(await видно(page, '.notice-scrim:not(.notice-scrim--soft)')));
+  ok('🔑 це не відмова людини: паузи «нагадати пізніше» немає',
+     !(await page.evaluate(() => !!localStorage.getItem('cstl-install-snooze-v1'))));
+  await page.evaluate(() => document.querySelector('.app-modal-close')?.click());
+  await page.waitForTimeout(1200);
+  ok('🔴 вхід закрили — банер повернувся', await видно(page, '.pwa-cta'));
+  const показиПісля = await page.evaluate(() => JSON.stringify(Object.entries(localStorage)
+    .filter(([k]) => /install/.test(k))));
+  ok('🔑 повернення не лічиться другим показом', показиДо === показиПісля,
+     `${показиДо} → ${показиПісля}`);
+  await ctx.close();
+}
+
 await browser.close();
 await stop();
 done();

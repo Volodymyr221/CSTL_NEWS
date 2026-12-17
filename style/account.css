@@ -28,6 +28,9 @@
   margin: 0 auto 12px;
   display: flex; align-items: center; justify-content: center;
   font-size: 28px;
+  /* 17.12 — замість емодзі (👤 ✉️ 🔑, аудит 11.12) лінійні іконки проєкту:
+     емодзі на кожній системі свій і до бренду не має стосунку. */
+  color: var(--red, #722F37);
   background: #F4F5F7;
   border-radius: 50%;
 }
@@ -149,7 +152,7 @@
    розмір шрифту, і відступи: у браузері виглядало б як «стилі не застосувались». */
 .acc-code {
   text-align: center;
-  font-size: 26px;
+  font-size: 28px;
   font-weight: 700;
   letter-spacing: 8px;
   padding: 14px 10px;

@@ -17,7 +17,7 @@
 // возить `send-bus-push` **щохвилини** і не пропускає; це той самий інструмент,
 // тільки чужа черга його не топить.
 //
-// 🛑 ЩО САМЕ МОЖНА БУДИТИ — ВПИСАНО В КОД, а не приймається із запиту.
+// 🛑 ЩО САМЕ МОЖНА БУДИТИ — ВПИСАНО В КОД (`ALLOWED`), запит лише обирає з нього.
 // Інакше той, хто дістався б секрету, запускав би БУДЬ-ЯКИЙ наш воркфлов —
 // зокрема деплой чи бекап бази. Те саме рішення вже стоїть у `publish-now`.
 //
@@ -38,8 +38,19 @@ const SUPABASE_SERVICE_ROLE_KEY = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
 const GITHUB_TOKEN = Deno.env.get('GITHUB_DISPATCH_TOKEN') || '';
 
 const REPO     = 'Volodymyr221/CSTL_NEWS';
-const WORKFLOW = 'rss-parser.yml';   // 🛑 не параметр. Див. шапку.
 const REF      = 'main';
+
+// 🆕 17.12 — БУДИМО НЕ ЛИШЕ НОВИНИ. Заміряно 13–17.12: парсер автобусів VOPAS
+// за розкладом GitHub (`3,33 * * * *`, 48 на добу) отримав 9 прогонів за 4.5
+// доби, діри до 18 годин — для розкладу автобусів це вже неправда на екрані.
+// Синк кабінету (`cms-sync`) — 7 прогонів за дві доби.
+// 🛑 Принцип шапки не змінено: ЩО можна будити, вирішує КОД. Запит лише
+// ОБИРАЄ з цього переліку; будь-що інше — відмова з причиною. Деплой і бекап
+// бази сюди не потрапляють ніколи.
+// 🔑 Без параметра — `rss-parser.yml`, рівно як до 17.12: чинний розклад
+// `nudge-rss-parser` (pg_cron) шле порожнє тіло і правок не потребує.
+const ALLOWED = ['rss-parser.yml', 'vopas-parser.yml', 'cms-sync.yml'] as const;
+const DEFAULT_WORKFLOW = 'rss-parser.yml';
 
 const cors = {
   'Access-Control-Allow-Origin': '*',
@@ -65,6 +76,16 @@ serve(async (req) => {
     if (!row?.value || row.value !== secretHeader) {
       return json({ nudged: false, reason: 'bad secret' }, 401);
     }
+
+    let wanted = DEFAULT_WORKFLOW;
+    try {
+      const body = await req.json();
+      if (body && typeof body.workflow === 'string' && body.workflow) wanted = body.workflow;
+    } catch (_) { /* порожнє тіло — це звичайний виклик новин */ }
+    if (!(ALLOWED as readonly string[]).includes(wanted)) {
+      return json({ nudged: false, reason: `workflow not allowed: ${wanted}` }, 400);
+    }
+    const WORKFLOW = wanted;
 
     if (!GITHUB_TOKEN) {
       // Кажемо ВГОЛОС і з адресою, де це лікується.
