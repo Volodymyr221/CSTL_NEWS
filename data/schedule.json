@@ -1,8 +1,8 @@
 {
   "version": 2,
   "source": "VOPAS — vopas.com.ua (авто-оновлення)",
-  "updatedAt": "16.12.2026",
-  "updatedTime": "09:56",
+  "updatedAt": "17.12.2026",
+  "updatedTime": "21:13",
   "carriers": {
     "під_яцишин_м_м": {
       "name": "під.Яцишин М.М.",
@@ -4298,102 +4298,10 @@
         }
       ],
       "fetchedAt": "16.12.2026",
-      "fetchedTime": "09:56"
+      "fetchedTime": "20:47"
     },
     "2026-12-17": {
       "routes": [
-        {
-          "id": "vopas_2017959",
-          "vopas_id": "2017959",
-          "name": "Ківерці Олика",
-          "carrier": "під_яцишин_м_м",
-          "bus": "БАЗ А 079.24",
-          "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
-          "departure_time": "06:50",
-          "arrival_time": "07:49",
-          "duration_min": 59,
-          "auto_generated": false,
-          "stops": [
-            {
-              "name": "Ківерці",
-              "km": 0.0,
-              "price_from_start": null
-            },
-            {
-              "name": "Піддубці",
-              "km": 12.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Струмівка",
-              "km": 19.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Гаразджа",
-              "km": 21.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Звірів",
-              "km": 29.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Арматнів",
-              "km": 33.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Пальче",
-              "km": 36.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Котів пов.",
-              "km": 46.0,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Дерно",
-              "km": 50.0,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Одеради АЗ",
-              "km": 54.1,
-              "price_from_start": 145.2
-            },
-            {
-              "name": "Дідичі",
-              "km": 57.1,
-              "price_from_start": 152.9
-            },
-            {
-              "name": "Олика",
-              "km": 59.6,
-              "price_from_start": 157.3
-            },
-            {
-              "name": "Чемерин",
-              "km": 63.1,
-              "price_from_start": 173.8
-            },
-            {
-              "name": "Жорнище",
-              "km": 67.0,
-              "price_from_start": 181.5
-            },
-            {
-              "name": "Носовичі",
-              "km": 69.7,
-              "price_from_start": 188.1
-            }
-          ],
-          "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=17.12.2026&time=00+%3A+00"
-        },
         {
           "id": "vopas_2017781",
           "vopas_id": "2017781",
@@ -4402,7 +4310,7 @@
           "bus": "БАЗ А 079.25",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "07:05",
           "arrival_time": "08:30",
           "duration_min": 85,
@@ -4494,7 +4402,7 @@
           "bus": "АТАМАН А-09216",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "07:50",
           "arrival_time": "09:00",
           "duration_min": 70,
@@ -4536,7 +4444,7 @@
           "bus": "Баз  А 091",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "09:10",
           "arrival_time": "10:50",
           "duration_min": 100,
@@ -4578,7 +4486,7 @@
           "bus": "БОГДАН А0902",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "09:20",
           "arrival_time": "10:15",
           "duration_min": 55,
@@ -4665,7 +4573,7 @@
           "bus": "БАЗ-А079.19",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "10:05",
           "arrival_time": "12:05",
           "duration_min": 120,
@@ -4762,7 +4670,7 @@
           "bus": "БАЗ А 079.25",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "10:10",
           "arrival_time": "11:45",
           "duration_min": 95,
@@ -4894,7 +4802,7 @@
           "bus": "БАЗ А 079.25",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "11:30",
           "arrival_time": "13:10",
           "duration_min": 100,
@@ -4935,8 +4843,8 @@
           "carrier": "під_яцишин_м_м",
           "bus": "БАЗ А 079.25",
           "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
+          "status": "cancelled",
+          "sale_active": false,
           "departure_time": "12:25",
           "arrival_time": "14:10",
           "duration_min": 105,
@@ -4978,7 +4886,7 @@
           "bus": "Баз  А  079.17",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "12:40",
           "arrival_time": "14:10",
           "duration_min": 90,
@@ -5170,7 +5078,7 @@
           "bus": "АТАМАН А-09216",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "13:05",
           "arrival_time": "14:30",
           "duration_min": 85,
@@ -5212,7 +5120,7 @@
           "bus": "БОГДАН А0902",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "13:30",
           "arrival_time": "14:42",
           "duration_min": 72,
@@ -5299,7 +5207,7 @@
           "bus": "БАЗ А 079.24",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "14:00",
           "arrival_time": "15:35",
           "duration_min": 95,
@@ -5341,7 +5249,7 @@
           "bus": "",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "14:25",
           "arrival_time": "16:05",
           "duration_min": 100,
@@ -5382,8 +5290,8 @@
           "carrier": "під_яцишин_м_м",
           "bus": "БАЗ А 079.24",
           "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
+          "status": "cancelled",
+          "sale_active": false,
           "departure_time": "14:55",
           "arrival_time": "16:35",
           "duration_min": 100,
@@ -5515,7 +5423,7 @@
           "bus": "",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "15:30",
           "arrival_time": "17:15",
           "duration_min": 105,
@@ -5612,7 +5520,7 @@
           "bus": "БОГДАН А0921",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "15:40",
           "arrival_time": "17:20",
           "duration_min": 100,
@@ -5654,7 +5562,7 @@
           "bus": "БОГДАН А0902",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "16:40",
           "arrival_time": "18:30",
           "duration_min": 110,
@@ -5696,7 +5604,7 @@
           "bus": "БАЗ А 079.24",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "16:50",
           "arrival_time": "18:00",
           "duration_min": 70,
@@ -5787,7 +5695,7 @@
           "carrier": "під_яцишин_м_м",
           "bus": "Баз  А 091",
           "days": "щодня",
-          "status": "scheduled",
+          "status": "cancelled",
           "sale_active": false,
           "departure_time": "17:15",
           "arrival_time": "18:55",
@@ -5829,8 +5737,8 @@
           "carrier": "під_яцишин_м_м",
           "bus": "БАЗ-А079.19",
           "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
+          "status": "cancelled",
+          "sale_active": false,
           "departure_time": "17:30",
           "arrival_time": "19:05",
           "duration_min": 95,
@@ -5972,7 +5880,7 @@
           "bus": "БАЗ-А 0 79",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "18:00",
           "arrival_time": "19:20",
           "duration_min": 80,
@@ -6064,7 +5972,7 @@
           "bus": "БОГДАН А0902",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "18:30",
           "arrival_time": "19:42",
           "duration_min": 72,
@@ -6151,7 +6059,7 @@
           "bus": "БАЗ-А 0 79",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "20:05",
           "arrival_time": "21:30",
           "duration_min": 85,
@@ -6241,8 +6149,8 @@
           "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=17.12.2026&time=00+%3A+00"
         }
       ],
-      "fetchedAt": "16.12.2026",
-      "fetchedTime": "09:56"
+      "fetchedAt": "17.12.2026",
+      "fetchedTime": "21:13"
     },
     "2026-12-18": {
       "routes": [
@@ -6435,98 +6343,6 @@
               "price_from_start": null
             }
           ]
-        },
-        {
-          "id": "vopas_2018369",
-          "vopas_id": "2018369",
-          "name": "Ківерці Олика",
-          "carrier": "під_яцишин_м_м",
-          "bus": "БАЗ А 079.24",
-          "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
-          "departure_time": "06:50",
-          "arrival_time": "07:49",
-          "duration_min": 59,
-          "auto_generated": false,
-          "stops": [
-            {
-              "name": "Ківерці",
-              "km": 0.0,
-              "price_from_start": null
-            },
-            {
-              "name": "Піддубці",
-              "km": 12.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Струмівка",
-              "km": 19.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Гаразджа",
-              "km": 21.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Звірів",
-              "km": 29.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Арматнів",
-              "km": 33.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Пальче",
-              "km": 36.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Котів пов.",
-              "km": 46.0,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Дерно",
-              "km": 50.0,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Одеради АЗ",
-              "km": 54.1,
-              "price_from_start": 145.2
-            },
-            {
-              "name": "Дідичі",
-              "km": 57.1,
-              "price_from_start": 152.9
-            },
-            {
-              "name": "Олика",
-              "km": 59.6,
-              "price_from_start": 157.3
-            },
-            {
-              "name": "Чемерин",
-              "km": 63.1,
-              "price_from_start": 173.8
-            },
-            {
-              "name": "Жорнище",
-              "km": 67.0,
-              "price_from_start": 181.5
-            },
-            {
-              "name": "Носовичі",
-              "km": 69.7,
-              "price_from_start": 188.1
-            }
-          ],
-          "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=18.12.2026&time=00+%3A+00"
         },
         {
           "id": "vopas_2018190",
@@ -8375,8 +8191,8 @@
           "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=18.12.2026&time=00+%3A+00"
         }
       ],
-      "fetchedAt": "16.12.2026",
-      "fetchedTime": "09:56"
+      "fetchedAt": "17.12.2026",
+      "fetchedTime": "21:13"
     },
     "2026-12-19": {
       "routes": [
@@ -8569,98 +8385,6 @@
               "price_from_start": null
             }
           ]
-        },
-        {
-          "id": "vopas_2018774",
-          "vopas_id": "2018774",
-          "name": "Ківерці Олика",
-          "carrier": "під_яцишин_м_м",
-          "bus": "БАЗ А 079.24",
-          "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
-          "departure_time": "06:50",
-          "arrival_time": "07:49",
-          "duration_min": 59,
-          "auto_generated": false,
-          "stops": [
-            {
-              "name": "Ківерці",
-              "km": 0.0,
-              "price_from_start": null
-            },
-            {
-              "name": "Піддубці",
-              "km": 12.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Струмівка",
-              "km": 19.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Гаразджа",
-              "km": 21.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Звірів",
-              "km": 29.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Арматнів",
-              "km": 33.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Пальче",
-              "km": 36.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Котів пов.",
-              "km": 46.0,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Дерно",
-              "km": 50.0,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Одеради АЗ",
-              "km": 54.1,
-              "price_from_start": 145.2
-            },
-            {
-              "name": "Дідичі",
-              "km": 57.1,
-              "price_from_start": 152.9
-            },
-            {
-              "name": "Олика",
-              "km": 59.6,
-              "price_from_start": 157.3
-            },
-            {
-              "name": "Чемерин",
-              "km": 63.1,
-              "price_from_start": 173.8
-            },
-            {
-              "name": "Жорнище",
-              "km": 67.0,
-              "price_from_start": 181.5
-            },
-            {
-              "name": "Носовичі",
-              "km": 69.7,
-              "price_from_start": 188.1
-            }
-          ],
-          "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=19.12.2026&time=00+%3A+00"
         },
         {
           "id": "vopas_2018599",
@@ -10509,8 +10233,8 @@
           "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=19.12.2026&time=00+%3A+00"
         }
       ],
-      "fetchedAt": "16.12.2026",
-      "fetchedTime": "09:56"
+      "fetchedAt": "17.12.2026",
+      "fetchedTime": "02:49"
     },
     "2026-12-20": {
       "routes": [
@@ -10703,98 +10427,6 @@
               "price_from_start": null
             }
           ]
-        },
-        {
-          "id": "vopas_2019179",
-          "vopas_id": "2019179",
-          "name": "Ківерці Олика",
-          "carrier": "під_яцишин_м_м",
-          "bus": "БАЗ А 079.24",
-          "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
-          "departure_time": "06:50",
-          "arrival_time": "07:49",
-          "duration_min": 59,
-          "auto_generated": false,
-          "stops": [
-            {
-              "name": "Ківерці",
-              "km": 0.0,
-              "price_from_start": null
-            },
-            {
-              "name": "Піддубці",
-              "km": 12.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Струмівка",
-              "km": 19.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Гаразджа",
-              "km": 21.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Звірів",
-              "km": 29.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Арматнів",
-              "km": 33.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Пальче",
-              "km": 36.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Котів пов.",
-              "km": 46.0,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Дерно",
-              "km": 50.0,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Одеради АЗ",
-              "km": 54.1,
-              "price_from_start": 145.2
-            },
-            {
-              "name": "Дідичі",
-              "km": 57.1,
-              "price_from_start": 152.9
-            },
-            {
-              "name": "Олика",
-              "km": 59.6,
-              "price_from_start": 157.3
-            },
-            {
-              "name": "Чемерин",
-              "km": 63.1,
-              "price_from_start": 173.8
-            },
-            {
-              "name": "Жорнище",
-              "km": 67.0,
-              "price_from_start": 181.5
-            },
-            {
-              "name": "Носовичі",
-              "km": 69.7,
-              "price_from_start": 188.1
-            }
-          ],
-          "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=20.12.2026&time=00+%3A+00"
         },
         {
           "id": "vopas_2019005",
@@ -12643,8 +12275,8 @@
           "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=20.12.2026&time=00+%3A+00"
         }
       ],
-      "fetchedAt": "16.12.2026",
-      "fetchedTime": "09:56"
+      "fetchedAt": "17.12.2026",
+      "fetchedTime": "02:49"
     },
     "2026-12-21": {
       "routes": [
@@ -12839,108 +12471,16 @@
           ]
         }
       ],
-      "fetchedAt": "16.12.2026",
-      "fetchedTime": "09:56"
+      "fetchedAt": "17.12.2026",
+      "fetchedTime": "02:49"
     },
     "2026-12-22": {
       "routes": [],
-      "fetchedAt": "16.12.2026",
-      "fetchedTime": "09:56"
+      "fetchedAt": "17.12.2026",
+      "fetchedTime": "02:49"
     },
     "2026-12-23": {
       "routes": [
-        {
-          "id": "vopas_2019585",
-          "vopas_id": "2019585",
-          "name": "Ківерці Олика",
-          "carrier": "під_яцишин_м_м",
-          "bus": "БАЗ А 079.24",
-          "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
-          "departure_time": "06:50",
-          "arrival_time": "07:49",
-          "duration_min": 59,
-          "auto_generated": false,
-          "stops": [
-            {
-              "name": "Ківерці",
-              "km": 0.0,
-              "price_from_start": null
-            },
-            {
-              "name": "Піддубці",
-              "km": 12.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Струмівка",
-              "km": 19.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Гаразджа",
-              "km": 21.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Звірів",
-              "km": 29.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Арматнів",
-              "km": 33.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Пальче",
-              "km": 36.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Котів пов.",
-              "km": 46.0,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Дерно",
-              "km": 50.0,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Одеради АЗ",
-              "km": 54.1,
-              "price_from_start": 145.2
-            },
-            {
-              "name": "Дідичі",
-              "km": 57.1,
-              "price_from_start": 152.9
-            },
-            {
-              "name": "Олика",
-              "km": 59.6,
-              "price_from_start": 157.3
-            },
-            {
-              "name": "Чемерин",
-              "km": 63.1,
-              "price_from_start": 173.8
-            },
-            {
-              "name": "Жорнище",
-              "km": 67.0,
-              "price_from_start": 181.5
-            },
-            {
-              "name": "Носовичі",
-              "km": 69.7,
-              "price_from_start": 188.1
-            }
-          ],
-          "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=23.12.2026&time=00+%3A+00"
-        },
         {
           "id": "vopas_2019406",
           "vopas_id": "2019406",
@@ -14788,8 +14328,8 @@
           "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=23.12.2026&time=00+%3A+00"
         }
       ],
-      "fetchedAt": "16.12.2026",
-      "fetchedTime": "09:56"
+      "fetchedAt": "17.12.2026",
+      "fetchedTime": "02:49"
     },
     "2026-12-24": {
       "routes": [
@@ -14984,103 +14524,11 @@
           ]
         }
       ],
-      "fetchedAt": "16.12.2026",
-      "fetchedTime": "09:56"
+      "fetchedAt": "17.12.2026",
+      "fetchedTime": "02:49"
     },
     "2026-12-25": {
       "routes": [
-        {
-          "id": "vopas_2020010",
-          "vopas_id": "2020010",
-          "name": "Ківерці Олика",
-          "carrier": "під_яцишин_м_м",
-          "bus": "БАЗ А 079.24",
-          "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
-          "departure_time": "06:50",
-          "arrival_time": "07:49",
-          "duration_min": 59,
-          "auto_generated": false,
-          "stops": [
-            {
-              "name": "Ківерці",
-              "km": 0.0,
-              "price_from_start": null
-            },
-            {
-              "name": "Піддубці",
-              "km": 12.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Струмівка",
-              "km": 19.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Гаразджа",
-              "km": 21.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Звірів",
-              "km": 29.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Арматнів",
-              "km": 33.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Пальче",
-              "km": 36.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Котів пов.",
-              "km": 46.0,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Дерно",
-              "km": 50.0,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Одеради АЗ",
-              "km": 54.1,
-              "price_from_start": 145.2
-            },
-            {
-              "name": "Дідичі",
-              "km": 57.1,
-              "price_from_start": 152.9
-            },
-            {
-              "name": "Олика",
-              "km": 59.6,
-              "price_from_start": 157.3
-            },
-            {
-              "name": "Чемерин",
-              "km": 63.1,
-              "price_from_start": 173.8
-            },
-            {
-              "name": "Жорнище",
-              "km": 67.0,
-              "price_from_start": 181.5
-            },
-            {
-              "name": "Носовичі",
-              "km": 69.7,
-              "price_from_start": 188.1
-            }
-          ],
-          "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=25.12.2026&time=00+%3A+00"
-        },
         {
           "id": "vopas_2019831",
           "vopas_id": "2019831",
@@ -16928,8 +16376,8 @@
           "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=25.12.2026&time=00+%3A+00"
         }
       ],
-      "fetchedAt": "16.12.2026",
-      "fetchedTime": "09:56"
+      "fetchedAt": "17.12.2026",
+      "fetchedTime": "02:49"
     },
     "2026-12-26": {
       "routes": [
@@ -17122,98 +16570,6 @@
               "price_from_start": null
             }
           ]
-        },
-        {
-          "id": "vopas_2020428",
-          "vopas_id": "2020428",
-          "name": "Ківерці Олика",
-          "carrier": "під_яцишин_м_м",
-          "bus": "БАЗ А 079.24",
-          "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
-          "departure_time": "06:50",
-          "arrival_time": "07:49",
-          "duration_min": 59,
-          "auto_generated": false,
-          "stops": [
-            {
-              "name": "Ківерці",
-              "km": 0.0,
-              "price_from_start": null
-            },
-            {
-              "name": "Піддубці",
-              "km": 12.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Струмівка",
-              "km": 19.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Гаразджа",
-              "km": 21.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Звірів",
-              "km": 29.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Арматнів",
-              "km": 33.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Пальче",
-              "km": 36.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Котів пов.",
-              "km": 46.0,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Дерно",
-              "km": 50.0,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Одеради АЗ",
-              "km": 54.1,
-              "price_from_start": 145.2
-            },
-            {
-              "name": "Дідичі",
-              "km": 57.1,
-              "price_from_start": 152.9
-            },
-            {
-              "name": "Олика",
-              "km": 59.6,
-              "price_from_start": 157.3
-            },
-            {
-              "name": "Чемерин",
-              "km": 63.1,
-              "price_from_start": 173.8
-            },
-            {
-              "name": "Жорнище",
-              "km": 67.0,
-              "price_from_start": 181.5
-            },
-            {
-              "name": "Носовичі",
-              "km": 69.7,
-              "price_from_start": 188.1
-            }
-          ],
-          "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=26.12.2026&time=00+%3A+00"
         },
         {
           "id": "vopas_2020254",
@@ -19062,8 +18418,8 @@
           "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=26.12.2026&time=00+%3A+00"
         }
       ],
-      "fetchedAt": "16.12.2026",
-      "fetchedTime": "09:56"
+      "fetchedAt": "17.12.2026",
+      "fetchedTime": "02:49"
     },
     "2026-12-27": {
       "routes": [
@@ -19256,98 +18612,6 @@
               "price_from_start": null
             }
           ]
-        },
-        {
-          "id": "vopas_2020860",
-          "vopas_id": "2020860",
-          "name": "Ківерці Олика",
-          "carrier": "під_яцишин_м_м",
-          "bus": "БАЗ А 079.24",
-          "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
-          "departure_time": "06:50",
-          "arrival_time": "07:49",
-          "duration_min": 59,
-          "auto_generated": false,
-          "stops": [
-            {
-              "name": "Ківерці",
-              "km": 0.0,
-              "price_from_start": null
-            },
-            {
-              "name": "Піддубці",
-              "km": 12.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Струмівка",
-              "km": 19.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Гаразджа",
-              "km": 21.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Звірів",
-              "km": 29.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Арматнів",
-              "km": 33.6,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Пальче",
-              "km": 36.1,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Котів пов.",
-              "km": 46.0,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Дерно",
-              "km": 50.0,
-              "price_from_start": 132.0
-            },
-            {
-              "name": "Одеради АЗ",
-              "km": 54.1,
-              "price_from_start": 145.2
-            },
-            {
-              "name": "Дідичі",
-              "km": 57.1,
-              "price_from_start": 152.9
-            },
-            {
-              "name": "Олика",
-              "km": 59.6,
-              "price_from_start": 157.3
-            },
-            {
-              "name": "Чемерин",
-              "km": 63.1,
-              "price_from_start": 173.8
-            },
-            {
-              "name": "Жорнище",
-              "km": 67.0,
-              "price_from_start": 181.5
-            },
-            {
-              "name": "Носовичі",
-              "km": 69.7,
-              "price_from_start": 188.1
-            }
-          ],
-          "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=27.12.2026&time=00+%3A+00"
         },
         {
           "id": "vopas_2020686",
@@ -21196,8 +20460,8 @@
           "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=27.12.2026&time=00+%3A+00"
         }
       ],
-      "fetchedAt": "16.12.2026",
-      "fetchedTime": "09:56"
+      "fetchedAt": "17.12.2026",
+      "fetchedTime": "02:49"
     },
     "2026-12-28": {
       "routes": [
