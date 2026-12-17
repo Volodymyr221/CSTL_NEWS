@@ -62,5 +62,7 @@ jobs:
             slug="$(basename "$d")"
             [ -f "$d/index.ts" ] || { echo "↷ $slug — немає index.ts, пропускаю"; continue; }
             echo "── $slug"
-            supabase functions deploy "$slug" --project-ref uabyfecseqnemvcqhdem
+            # 🔴 17.12 — `--yes`: нова CLI питає «Confirmation required» і без
+            # термінала виходить з 1, нічого не змінивши (прогін 50163187861).
+            supabase functions deploy "$slug" --project-ref uabyfecseqnemvcqhdem --yes
           done
