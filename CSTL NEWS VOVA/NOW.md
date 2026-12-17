@@ -9,30 +9,31 @@
 > 🤖 **Блок нижче генерує `scripts/now_update.mjs`. Руками не правити** —
 > при наступному прогоні правку зітре. Проза під блоком не чіпається ніколи.
 
-**Зріз на:** 2026-12-17 21:39 UTC
+**Зріз на:** 2026-12-17 21:45 UTC
 
 | поле | значення |
 |---|---|
 | гілка | `claude/eloquent-allen-7j708m` |
-| останній коміт людини | `f83079dd7` 17.12 21:39 — Merge remote-tracking branch 'origin/main' into claude/eloquent-allen-7j708m |
+| останній коміт людини | `5f328a4da` 17.12 21:45 — Merge remote-tracking branch 'origin/main' into claude/eloquent-allen-7j708m |
 | `CACHE_NAME` (з `sw.js`) | `cstl-20261217-2257` |
 | останній PR у `main` | #1317 |
 | стендів на диску | 201 |
-| незакомічених файлів | 1 ⚠️ |
+| незакомічених файлів | 3 ⚠️ |
 | журнал за 2026-12-17 | **НЕМАЄ** ⚠️ |
 | потік `/byyou` | done — потік не названо |
 
 **Не доїхало в `main`** (чесна мірка — `diff` на дві крапки):
 
-- ✅ нічого. Уся робота гілки вже в `main`.
+- `CSTL NEWS VOVA/NOW.md`
+- `_session-log/vova-2026-12-11b.md`
 
 **Останні кроки (без автокомітів парсерів):**
 
+- `5f328a4da` 17.12 21:45 — Merge remote-tracking branch 'origin/main' into claude/eloquent-allen-7j708m
+- `be44f9e37` 17.12 21:39 — docs: функції задеплоєно (#1317)
 - `f83079dd7` 17.12 21:39 — Merge remote-tracking branch 'origin/main' into claude/eloquent-allen-7j708m
 - `34979f115` 17.12 21:38 — ci(functions): --yes для нової Supabase CLI (#1317)
 - `ffcfa7eb4` 17.12 21:38 — ci(functions): --yes для нової Supabase CLI
-- `6624a351f` 17.12 21:37 — docs: журнал деплою #1316
-- `c3e34a1f5` 17.12 21:36 — Merge remote-tracking branch 'origin/main' into claude/eloquent-allen-7j708m
 
 <!-- AUTO:END -->
 
