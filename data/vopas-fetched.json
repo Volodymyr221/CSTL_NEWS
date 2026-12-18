@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T19:18:40.104065+02:00",
+  "fetched_at": "2026-12-18T19:48:27.140499+02:00",
   "date": "18.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -5742,8 +5742,8 @@
       "carrier": "Шелест С.Г. м. Горохів",
       "bus": "БАЗ-А 0 79",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -5757,8 +5757,8 @@
       "carrier": "СДС ТРАНС",
       "bus": "ФОЛЬКСВАГЕН LT35",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -5772,8 +5772,8 @@
       "carrier": "Новак М.Б. 45607 Волинська обл",
       "bus": "",
       "price": null,
-      "status": "з платформи",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
