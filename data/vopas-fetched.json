@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T21:36:40.437884+02:00",
+  "fetched_at": "2026-12-18T21:48:30.055571+02:00",
   "date": "18.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -6042,8 +6042,8 @@
       "carrier": "АТАСС-БОРИСПІЛЬ ПрАТ",
       "bus": "",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
