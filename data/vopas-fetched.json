@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T16:48:42.120692+02:00",
+  "fetched_at": "2026-12-18T16:56:18.696319+02:00",
   "date": "18.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -4677,8 +4677,8 @@
       "carrier": "під.Яцишин М.М.",
       "bus": "БАЗ А 079.24",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -4692,8 +4692,8 @@
       "carrier": "Мандзюк В.І.Будятичі 13.5",
       "bus": "Фольсваген Крафтер",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -4707,8 +4707,8 @@
       "carrier": "Кот Р.А.",
       "bus": "МАН-11.230 HOLCL",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -4722,8 +4722,8 @@
       "carrier": "Алексєєв І. Ю. 45500 смт.Локач",
       "bus": "БОГДАН А 09212",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -4737,8 +4737,8 @@
       "carrier": "Цимбалюк І.І.-",
       "bus": "БАЗ-А 0 79",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
