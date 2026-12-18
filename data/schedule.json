@@ -1,8 +1,8 @@
 {
   "version": 2,
   "source": "VOPAS — vopas.com.ua (авто-оновлення)",
-  "updatedAt": "18.12.2026",
-  "updatedTime": "23:48",
+  "updatedAt": "19.12.2026",
+  "updatedTime": "00:18",
   "carriers": {
     "під_яцишин_м_м": {
       "name": "під.Яцишин М.М.",
@@ -10233,8 +10233,8 @@
           "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=19.12.2026&time=00+%3A+00"
         }
       ],
-      "fetchedAt": "18.12.2026",
-      "fetchedTime": "23:48"
+      "fetchedAt": "19.12.2026",
+      "fetchedTime": "00:18"
     },
     "2026-12-20": {
       "routes": [
@@ -12275,7 +12275,7 @@
           "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=20.12.2026&time=00+%3A+00"
         }
       ],
-      "fetchedAt": "18.12.2026",
+      "fetchedAt": "19.12.2026",
       "fetchedTime": "00:18"
     },
     "2026-12-21": {
@@ -12471,12 +12471,12 @@
           ]
         }
       ],
-      "fetchedAt": "18.12.2026",
+      "fetchedAt": "19.12.2026",
       "fetchedTime": "00:18"
     },
     "2026-12-22": {
       "routes": [],
-      "fetchedAt": "18.12.2026",
+      "fetchedAt": "19.12.2026",
       "fetchedTime": "00:18"
     },
     "2026-12-23": {
@@ -14328,7 +14328,7 @@
           "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=23.12.2026&time=00+%3A+00"
         }
       ],
-      "fetchedAt": "18.12.2026",
+      "fetchedAt": "19.12.2026",
       "fetchedTime": "00:18"
     },
     "2026-12-24": {
@@ -14524,7 +14524,7 @@
           ]
         }
       ],
-      "fetchedAt": "18.12.2026",
+      "fetchedAt": "19.12.2026",
       "fetchedTime": "00:18"
     },
     "2026-12-25": {
@@ -16376,7 +16376,7 @@
           "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=25.12.2026&time=00+%3A+00"
         }
       ],
-      "fetchedAt": "18.12.2026",
+      "fetchedAt": "19.12.2026",
       "fetchedTime": "00:18"
     },
     "2026-12-26": {
@@ -18418,7 +18418,7 @@
           "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=26.12.2026&time=00+%3A+00"
         }
       ],
-      "fetchedAt": "18.12.2026",
+      "fetchedAt": "19.12.2026",
       "fetchedTime": "00:18"
     },
     "2026-12-27": {
@@ -20460,7 +20460,7 @@
           "vopas_url": "https://vopas.com.ua/search/?from=%D0%9B%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&to=%D0%9B%D1%83%D1%86%D1%8C%D0%BA&date=27.12.2026&time=00+%3A+00"
         }
       ],
-      "fetchedAt": "18.12.2026",
+      "fetchedAt": "19.12.2026",
       "fetchedTime": "00:18"
     },
     "2026-12-28": {
