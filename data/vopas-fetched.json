@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T20:48:23.008487+02:00",
+  "fetched_at": "2026-12-18T21:18:36.593996+02:00",
   "date": "18.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -6012,9 +6012,9 @@
       "carrier": "КОВЕЛЬ АТП 10706",
       "bus": "БАЗ А 079.25",
       "price": null,
-      "status": "Рейс зірваний",
+      "status": "продаж припинено",
       "sale_active": false,
-      "cancelled": true,
+      "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
     },
