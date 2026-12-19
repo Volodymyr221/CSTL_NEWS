@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T19:18:36.453232+02:00",
+  "fetched_at": "2026-12-19T19:48:33.287665+02:00",
   "date": "19.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -5682,8 +5682,8 @@
       "carrier": "СДС ТРАНС",
       "bus": "ФОЛЬКСВАГЕН LT35",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -5697,8 +5697,8 @@
       "carrier": "Новак М.Б. 45607 Волинська обл",
       "bus": "",
       "price": null,
-      "status": "з платформи",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
