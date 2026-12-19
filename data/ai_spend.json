@@ -1,6 +1,71 @@
 {
   "runs": [
     {
+      "ts": 1797684070007,
+      "mission": "holiday:⛪ Різдво за старим стилем (У",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 496,
+      "cache_read": 0,
+      "cache_write": 1231,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.008,
+      "note": ""
+    },
+    {
+      "ts": 1797684058475,
+      "mission": "holiday:⛪ Богоявлення (Водохреще, Йо",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 436,
+      "cache_read": 0,
+      "cache_write": 1282,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0076,
+      "note": ""
+    },
+    {
+      "ts": 1797684049179,
+      "mission": "holiday:🇺🇦 Новий рік",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 509,
+      "cache_read": 0,
+      "cache_write": 1238,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0082,
+      "note": ""
+    },
+    {
+      "ts": 1797684038343,
+      "mission": "holiday:🇺🇦 Різдво Христове",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 398,
+      "cache_read": 0,
+      "cache_write": 1291,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0072,
+      "note": ""
+    },
+    {
+      "ts": 1797684029922,
+      "mission": "holiday:⛪ Святвечір (Надвечір'я Різд",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 570,
+      "cache_read": 0,
+      "cache_write": 1299,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.009,
+      "note": ""
+    },
+    {
       "ts": 1797599660600,
       "mission": "holiday:⛪ Різдво за старим стилем (У",
       "model": "claude-sonnet-5",
@@ -717,82 +782,11 @@
       "found": 0,
       "cost_usd": 0.0227,
       "note": ""
-    },
-    {
-      "ts": 1796991668977,
-      "mission": "Громада №4",
-      "model": "claude-sonnet-5",
-      "input_tokens": 6,
-      "output_tokens": 3470,
-      "cache_read": 35672,
-      "cache_write": 35285,
-      "web_searches": 4,
-      "found": 2,
-      "cost_usd": 0.1701,
-      "note": "",
-      "effort": "medium"
-    },
-    {
-      "ts": 1796991614737,
-      "mission": "Громада №3",
-      "model": "claude-sonnet-5",
-      "input_tokens": 6,
-      "output_tokens": 3993,
-      "cache_read": 38287,
-      "cache_write": 38057,
-      "web_searches": 4,
-      "found": 2,
-      "cost_usd": 0.1827,
-      "note": "",
-      "effort": "medium"
-    },
-    {
-      "ts": 1796991551734,
-      "mission": "Громада №2",
-      "model": "claude-sonnet-5",
-      "input_tokens": 6,
-      "output_tokens": 4456,
-      "cache_read": 36066,
-      "cache_write": 28860,
-      "web_searches": 3,
-      "found": 2,
-      "cost_usd": 0.1539,
-      "note": "",
-      "effort": "medium"
-    },
-    {
-      "ts": 1796991478511,
-      "mission": "Громада №1",
-      "model": "claude-sonnet-5",
-      "input_tokens": 6,
-      "output_tokens": 2841,
-      "cache_read": 35168,
-      "cache_write": 27345,
-      "web_searches": 3,
-      "found": 2,
-      "cost_usd": 0.1338,
-      "note": "",
-      "effort": "medium"
-    },
-    {
-      "ts": 1796980612892,
-      "mission": "Громада №1",
-      "model": "claude-sonnet-5",
-      "input_tokens": 0,
-      "output_tokens": 0,
-      "cache_read": 0,
-      "cache_write": 0,
-      "web_searches": 0,
-      "found": 0,
-      "cost_usd": 0.0,
-      "note": "відмова API: на рахунку немає коштів — не списано (виправлено 11.12, було +$0.30 фантомом)",
-      "effort": "medium",
-      "suspect_usd": 0.0
     }
   ],
   "totals": {
-    "cost_usd": 24.4416,
-    "runs": 435,
+    "cost_usd": 24.4816,
+    "runs": 440,
     "web_searches": 340
   },
   "months": {
@@ -825,13 +819,13 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 1.9446,
-      "runs": 69,
+      "cost_usd": 1.9846,
+      "runs": 74,
       "web_searches": 26,
-      "fair_usd": 1.9446
+      "fair_usd": 1.9846
     }
   },
-  "updated_ts": 1797599660600,
+  "updated_ts": 1797684070007,
   "agent_status": {
     "стан": "працює",
     "причина": "",
