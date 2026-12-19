@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T16:18:37.025830+02:00",
+  "fetched_at": "2026-12-19T16:29:59.431161+02:00",
   "date": "19.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -4377,9 +4377,9 @@
       "carrier": "під.Хайчевський О.В.",
       "bus": "БАЗ А 079.24",
       "price": null,
-      "status": "Рейс зірваний",
+      "status": "продаж припинено",
       "sale_active": false,
-      "cancelled": true,
+      "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
     },
@@ -4392,8 +4392,8 @@
       "carrier": "Приходько Н.В.",
       "bus": "БАЗ А 079.25",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -4407,8 +4407,8 @@
       "carrier": "Тарасюк Ю.А.",
       "bus": "ПАЗ З205",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -4422,8 +4422,8 @@
       "carrier": "ТОВ \"Кантол бустревел\"",
       "bus": "",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -4437,8 +4437,8 @@
       "carrier": "Скрипцов Р.В.",
       "bus": "БАЗ А 079.24",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -4452,8 +4452,8 @@
       "carrier": "Веснянка В.М. 45605 с.Боратин",
       "bus": "БАЗ А 079.25",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -4467,8 +4467,8 @@
       "carrier": "Скрипцов Р.В.",
       "bus": "МЕРСЕДЕС-БЕНЦ",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -4482,8 +4482,8 @@
       "carrier": "під.Яцишин М.М.",
       "bus": "БАЗ А 079.25",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -4497,8 +4497,8 @@
       "carrier": "Приходько Н.В.",
       "bus": "Баз А 079.14",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
