@@ -9,38 +9,30 @@
 > 🤖 **Блок нижче генерує `scripts/now_update.mjs`. Руками не правити** —
 > при наступному прогоні правку зітре. Проза під блоком не чіпається ніколи.
 
-**Зріз на:** 2026-12-20 22:05 UTC
+**Зріз на:** 2026-12-20 22:31 UTC
 
 | поле | значення |
 |---|---|
 | гілка | `claude/eloquent-allen-7j708m` |
-| останній коміт людини | `65313d2b3` 20.12 22:05 — Merge remote-tracking branch 'origin/main' into claude/eloquent-allen-7j708m |
-| `CACHE_NAME` (з `sw.js`) | `cstl-20261220-2125` |
-| останній PR у `main` | не видно в останніх комітах |
+| останній коміт людини | `3f183acfc` 20.12 22:29 — Merge origin/main |
+| `CACHE_NAME` (з `sw.js`) | `cstl-20261221-0031` |
+| останній PR у `main` | #1319 |
 | стендів на диску | 202 |
-| незакомічених файлів | 0 ✅ |
+| незакомічених файлів | 8 ⚠️ |
 | журнал за 2026-12-20 | **НЕМАЄ** ⚠️ |
 | потік `/byyou` | done — потік не названо |
 
 **Не доїхало в `main`** (чесна мірка — `diff` на дві крапки):
 
-- `.claude/skills/ux-motion-principles/SKILL.md`
-- `CSTL NEWS VOVA/CLAUDE.md`
-- `CSTL NEWS VOVA/NOW.md`
-- `CSTL NEWS VOVA/START_HERE.md`
-- `CSTL NEWS VOVA/docs/PROHALYNY_ZAPUSKU_2026-12-16.md`
 - `_session-log/vova-2026-12-11b.md`
-- `bundle.js`
-- `src/core/account-ui.js`
-- …ще 10 (повністю — `git diff --name-only origin/main..HEAD`)
 
 **Останні кроки (без автокомітів парсерів):**
 
-- `65313d2b3` 20.12 22:05 — Merge remote-tracking branch 'origin/main' into claude/eloquent-allen-7j708m
-- `0bd44d0e8` 20.12 21:25 — feat(motion): скіл ux-motion-principles — підскок лайка/закладки, тряска невірного коду, «Зменшити рух» для пульсацій, токени тривалостей
-- `20d45572e` 20.12 21:22 — Merge remote-tracking branch 'origin/main' into claude/eloquent-allen-7j708m
-- `e16bc7ae1` 20.12 21:19 — tmp: прибрано тимчасове завантаження фото (фото вже в сховищі)
-- `de1cd1d64` 20.12 21:18 — tmp: завантаження фото оголошень (чаї Макса) у сховище
+- `3f183acfc` 20.12 22:29 — Merge origin/main
+- `d93310577` 20.12 22:25 — ai(news): памʼять+чернетки+витрати 20.12 22:25 UTC
+- `3df10da4a` 20.12 22:08 — docs(log): PR #1319 задеплоєно
+- `727b07363` 20.12 22:05 — feat(motion): скіл ux-motion-principles — мікро-відгуки рухом (#1319)
+- `4e8259f50` 20.12 22:05 — docs(now): пульс
 
 <!-- AUTO:END -->
 

@@ -4567,3 +4567,25 @@ textarea.cm-board-input.bm-invalid {
   opacity: .72;
   letter-spacing: .01em;
 }
+
+/* ===== 20.12 — ЕКРАН УСПІХУ ПІСЛЯ ПОДАЧІ ОГОЛОШЕННЯ (`openSubmitSuccess`) =====
+   Скіл ux-motion-principles, принцип «пік-кінець»: кінець найдовшої дії
+   застосунку дістає власний момент. Коло домальовується, за ним галочка —
+   рух розповідає «готово», а не прикрашає. Під «Зменшити рух» — одразу кінцевий
+   кадр. Тривалості з токенів `--dur-*`. */
+.bsx { display: flex; flex-direction: column; align-items: center; padding-top: 6px; }
+.bsx-mark { width: 72px; height: 72px; margin-bottom: 16px; }
+.bsx-mark svg { width: 100%; height: 100%; fill: none; stroke: var(--brand-ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.bsx-ring { stroke-dasharray: 151; stroke-dashoffset: 151; animation: bsx-draw var(--dur-slow) var(--ease-out) 120ms forwards; }
+.bsx-tick { stroke-dasharray: 36; stroke-dashoffset: 36; animation: bsx-draw var(--dur-base) var(--ease-out) 400ms forwards; }
+@keyframes bsx-draw { to { stroke-dashoffset: 0; } }
+.app-modal-body .bsx-h { margin: 0 0 8px; font-size: 19px; font-weight: 700; color: var(--ink); }
+.app-modal-body .bsx-p { margin: 0 0 20px; font-size: 15px; line-height: 1.45; color: var(--ink-soft); }
+.bsx-btn { width: 100%; min-height: 48px; border: 0; border-radius: 14px; font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
+.bsx-btn--main { background: var(--brand-grad-sm); color: #fff; }
+.bsx-btn--main:active { background: var(--brand-grad-press); }
+.bsx-btn--ghost { margin-top: 6px; background: none; color: var(--brand-ink); }
+.bsx-btn--ghost:active { background: var(--board-press, rgba(0,0,0,.05)); }
+@media (prefers-reduced-motion: reduce) {
+  .bsx-ring, .bsx-tick { animation: none; stroke-dashoffset: 0; }
+}
