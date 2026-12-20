@@ -27,6 +27,7 @@ import {
 } from '../core/supabase.js';
 import { ensurePushSubscription, pushBlockedMsg } from '../core/push.js';
 import { uploadImageReliable, uploadBlobWithRetry } from '../core/upload.js';
+import { popOnce } from '../core/motion.js';   // підскок лайка (20.12, скіл ux-motion-principles)
 import { VIDEO_ACCEPT, videoFileProblem, readVideoMeta, uploadPostVideo, formatVideoDuration } from '../core/video.js';   // відео в дописах (12.10)
 import { hasVideo, videoBlockHtml, wireFeedVideos, handleVideoTap } from '../core/video-feed.js';   // відео в стрічці: картка, автоплей, перегляд   // стиснення+повтор — єдиний надійний шлях
 import { openLayer, closeLayer } from '../core/layers.js'; // повноекранні шари ↔ історія браузера
@@ -1760,6 +1761,8 @@ function toggleLike(postId) {
   // Оптимістично — одразу, ще до черги: екран не має чекати на мережу.
   reactionMap.set(postId, { count: Math.max(0, rx.count + (on ? 1 : -1)), my: on });
   patchLike(postId);
+  // Підскок серця — лише на СВІЙ тап і лише коли ставимо (20.12, `core/motion.js`).
+  if (on) document.querySelectorAll(`[data-like="${postId}"] .fd-ic`).forEach(popOnce);
 
   const prev = _likeQueue.get(postId) || Promise.resolve();
   const next = prev.then(async () => {

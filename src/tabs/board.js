@@ -20,6 +20,7 @@ import { openBoardModal } from './community-modal.js';
 import { catColor, catIcon, catShort, catLabel, ALL_ICON, BOARD_CATEGORIES as CATS } from '../core/board-categories.js';
 import { startChatFromPost, openMyAds, openThreadsList, paintUnreadBadge, hasThreadsCached, unreadChatsCount } from './board-chat.js';
 import { onReturn } from '../core/refresh-on-return.js';   // «повернувся на вкладку → свіже» (07.08)
+import { popOnce } from '../core/motion.js';   // підскок закладки (20.12)
 import { requireAuth, isLoggedIn, currentUserId, onAuthChange, authReady } from '../core/auth.js';
 import {
   fetchPublishedPosts, fetchPublishedAnnouncements, isSupabaseReady, subscribePosts,
@@ -2789,6 +2790,8 @@ function attachBoardDelegation() {
       // своїм класом стану. Без цього рядка іконка мінялась, а колір «збережено» — ні.
       saveBtn.classList.toggle('cm-ad-round--on', nowSaved && saveBtn.classList.contains('cm-ad-round'));
       saveBtn.setAttribute('aria-label', nowSaved ? 'Прибрати зі збережених' : 'Зберегти у Мої');
+      // Підскок закладки — лише коли ЗБЕРІГАЄМО (20.12, `core/motion.js`).
+      if (nowSaved) popOnce(saveBtn.querySelector('svg') || saveBtn);
       // Якщо у табі «Мої» прибираємо — закрити відкриту зум-модалку (клік по затемненню
       // → collapse) і перерендерити стрічку (картка зникає).
       // ⚠️ Затемнення модалки оголошення живе в `body` (свій вузол), а не `#board-backdrop`:

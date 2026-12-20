@@ -193,3 +193,8 @@
   100% { background-position: -200% 0; }
 }
 
+
+/* ♿ 20.12 — скелетон без мерехтіння під «Зменшити рух» (так само, як `.hm-sk`). */
+@media (prefers-reduced-motion: reduce) {
+  .ev-skel-img, .ev-skel-line { animation: none; }
+}

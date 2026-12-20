@@ -1858,3 +1858,20 @@
 /* ⚠️ notify=on, але push недоступний (немає дозволу / не iOS-PWA) — бурштиновий */
 .sr-bell--warn { color: #C77800; border-color: rgba(199,120,0,0.45); background: #FFF8EE; }
 
+
+/* ♿ 20.12 — «ЗМЕНШИТИ РУХ» ДЛЯ НЕСКІНЧЕННИХ ПУЛЬСАЦІЙ (скіл `ux-motion-principles`).
+   📐 Заміряно: у Автобусах ВІСІМ нескінченних пульсацій (крапки стану, поточна
+   зупинка, «поспішай»), і жодна не зважала на налаштування «Зменшити рух».
+   🔑 Інформацію несе КОЛІР крапки, а не пульс — тож статична крапка каже те саме.
+   Людина з вестибулярними розладами не мусить дивитись на мерехтіння, поки чекає
+   автобус. Заразом це батарея: нескінченна анімація будить екран щокадру. */
+@media (prefers-reduced-motion: reduce) {
+  .bhv4-state-dot--waiting,
+  .bhv4-state-dot--urgent,
+  .bhv4-state-dot--enroute,
+  .bhv4--enroute .bhv4-dot--current,
+  .bus-smart-hurry,
+  .bs-stop-icon--current,
+  .bs-soon-dot,
+  .bs-live-dot { animation: none; }
+}
