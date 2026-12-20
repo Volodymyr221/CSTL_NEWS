@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T07:59:46.394837+02:00",
+  "fetched_at": "2026-12-20T08:18:40.686918+02:00",
   "date": "20.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -942,8 +942,8 @@
       "carrier": "Кисляк С.Т.",
       "bus": "МАН В 3212",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -957,8 +957,8 @@
       "carrier": "Приходько Н.В.",
       "bus": "БАЗ А 079.24",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -972,8 +972,8 @@
       "carrier": "Процик О.Є.-",
       "bus": "МЕРСЕДЕС-БЕНЦ  312 D",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -987,8 +987,8 @@
       "carrier": "Гламазда В.В. Волинська обл.",
       "bus": "Деніс",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -1002,8 +1002,8 @@
       "carrier": "ТзОВ \"АТП Луцьк\"-",
       "bus": "БАЗ А 079.24",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -1197,9 +1197,9 @@
       "carrier": "Гламазда В.В. Волинська обл.",
       "bus": "БАЗ А 079.24",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
-      "cancelled": false,
+      "status": "Рейс зірваний",
+      "sale_active": false,
+      "cancelled": true,
       "from": "Личани",
       "to": "Луцьк"
     },
@@ -5502,9 +5502,9 @@
       "carrier": "ТзОВ''Галактика Авто''",
       "bus": "Фольксваген LT",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
-      "cancelled": false,
+      "status": "Рейс зірваний",
+      "sale_active": false,
+      "cancelled": true,
       "from": "Личани",
       "to": "Луцьк"
     },
