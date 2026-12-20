@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T19:05:28.645560+02:00",
+  "fetched_at": "2026-12-20T19:18:31.630941+02:00",
   "date": "20.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -5532,8 +5532,8 @@
       "carrier": "Коляда О.Г.-",
       "bus": "БАЗ А 079.24",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -5547,8 +5547,8 @@
       "carrier": "Демчук Ю.Д. м.Рівне",
       "bus": "МЕРСЕДЕС-БЕНЦ",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -5562,8 +5562,8 @@
       "carrier": "ТДВ \"Ковельське АТП \"",
       "bus": "МІЦУБІСІ prenses m",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -5577,8 +5577,8 @@
       "carrier": "Мілінчук В.О. 45605 с.Боратин",
       "bus": "ФОЛЬКСВАГЕН LT35",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
