@@ -1,0 +1,28 @@
+# ТИМЧАСОВИЙ (20.12): завантажує фото оголошень Макса (чаї) у сховище community-photos.
+# Працює лише на робочій гілці, після успіху файл і тека board-upload/ видаляються.
+name: tmp-board-upload
+on:
+  push:
+    branches: [claude/eloquent-allen-7j708m]
+    paths: ['board-upload/**', '.github/workflows/tmp-board-upload.yml']
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload photos
+        env:
+          KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          set -e
+          BASE=https://uabyfecseqnemvcqhdem.supabase.co/storage/v1/object
+          DIR=31f36209-a12a-42db-a5bf-879efa6d0c33
+          for f in board-upload/*.jpg; do
+            name="$DIR/tea-$(basename "$f" .jpg)-20261220.jpg"
+            code=$(curl -s -o resp.txt -w '%{http_code}' -X POST "$BASE/community-photos/$name" \
+              -H "Authorization: Bearer $KEY" -H "apikey: $KEY" \
+              -H "Content-Type: image/jpeg" -H "cache-control: max-age=31536000" -H "x-upsert: true" \
+              --data-binary @"$f")
+            echo "$code $BASE/public/community-photos/$name"
+            [ "$code" -ge 200 ] && [ "$code" -lt 300 ] || { cat resp.txt; exit 1; }
+          done
