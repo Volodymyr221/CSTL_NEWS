@@ -31,7 +31,8 @@ import { ICONS } from './icons.js';
 import { openSavedHub } from './saved-hub.js';
 import { SETTLEMENTS, OTHER_SETTLEMENT } from './settlements.js';
 import { escapeHtml, showToast, avatarCircle, fullName } from './utils.js';
-import { uploadAvatarPair } from './upload.js';   // дрібне+велике фото жителя за один захід
+import { uploadAvatarPair } from './upload.js';
+import { shakeOnce } from './motion.js';   // тряска поля при невірному коді (20.12)   // дрібне+велике фото жителя за один захід
 import { openModal as openModalPrimitive, closeModal as closeModalPrimitive } from './modal.js';
 
 // 🔴 30.08 — ПЕРЕВІРКА «ЦЕ НОВИЙ ЖИТЕЛЬ?» ПРИВʼЯЗАНА ДО ЛЮДИНИ, А НЕ ДО ЗАПУСКУ.
@@ -318,7 +319,7 @@ function openJoin(reason) {
       busy(check, true, 'Перевіряю…');
       const r = await verifyEmailCode(addr, code);
       busy(check, false);
-      if (!r.ok) { showErr(r.error); input.select(); return; }
+      if (!r.ok) { showErr(r.error); shakeOnce(input); input.select(); return; }   // тряска + текст (20.12)
       close();                       // саме СВОЮ картку — див. коментар угорі
       showToast('Ви увійшли', 2200);
     });
