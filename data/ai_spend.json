@@ -1,6 +1,71 @@
 {
   "runs": [
     {
+      "ts": 1797770824379,
+      "mission": "holiday:⛪ Різдво за старим стилем (У",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 612,
+      "cache_read": 0,
+      "cache_write": 1231,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0092,
+      "note": ""
+    },
+    {
+      "ts": 1797770810485,
+      "mission": "holiday:⛪ Богоявлення (Водохреще, Йо",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 518,
+      "cache_read": 0,
+      "cache_write": 1282,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0084,
+      "note": ""
+    },
+    {
+      "ts": 1797770799224,
+      "mission": "holiday:🇺🇦 Новий рік",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 485,
+      "cache_read": 0,
+      "cache_write": 1238,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0079,
+      "note": ""
+    },
+    {
+      "ts": 1797770788649,
+      "mission": "holiday:🇺🇦 Різдво Христове",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 521,
+      "cache_read": 0,
+      "cache_write": 1291,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0084,
+      "note": ""
+    },
+    {
+      "ts": 1797770777724,
+      "mission": "holiday:⛪ Святвечір (Надвечір'я Різд",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 543,
+      "cache_read": 0,
+      "cache_write": 1299,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0087,
+      "note": ""
+    },
+    {
       "ts": 1797687072782,
       "mission": "istoriya:hist:єврейська-олика",
       "model": "claude-opus-5",
@@ -717,76 +782,11 @@
       "found": 1,
       "cost_usd": 0.0077,
       "note": ""
-    },
-    {
-      "ts": 1797033102496,
-      "mission": "holiday:🇺🇦 Новий рік",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 539,
-      "cache_read": 0,
-      "cache_write": 1238,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0085,
-      "note": ""
-    },
-    {
-      "ts": 1797033089433,
-      "mission": "holiday:🇺🇦 Різдво Христове",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 614,
-      "cache_read": 0,
-      "cache_write": 1291,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0094,
-      "note": ""
-    },
-    {
-      "ts": 1797033077606,
-      "mission": "holiday:⛪ Святвечір (Надвечір'я Різд",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 543,
-      "cache_read": 0,
-      "cache_write": 1299,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0087,
-      "note": ""
-    },
-    {
-      "ts": 1796991913464,
-      "mission": "istoriya:hist:луцька-брама-1630",
-      "model": "claude-opus-5",
-      "input_tokens": 4312,
-      "output_tokens": 288,
-      "cache_read": 0,
-      "cache_write": 0,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0288,
-      "note": "Луцька брама: оборонна споруда Олики, якій майже 400 років"
-    },
-    {
-      "ts": 1796991869905,
-      "mission": "olyka:hist:громада-в-цифрах",
-      "model": "claude-opus-5",
-      "input_tokens": 6106,
-      "output_tokens": 295,
-      "cache_read": 0,
-      "cache_write": 0,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0379,
-      "note": "Олицька громада в цифрах"
     }
   ],
   "totals": {
-    "cost_usd": 24.5129,
-    "runs": 441,
+    "cost_usd": 24.5555,
+    "runs": 446,
     "web_searches": 340
   },
   "months": {
@@ -819,13 +819,13 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 2.0159,
-      "runs": 75,
+      "cost_usd": 2.0585,
+      "runs": 80,
       "web_searches": 26,
-      "fair_usd": 2.0159
+      "fair_usd": 2.0585
     }
   },
-  "updated_ts": 1797687072782,
+  "updated_ts": 1797770824379,
   "agent_status": {
     "стан": "працює",
     "причина": "",
