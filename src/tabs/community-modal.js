@@ -17,6 +17,7 @@ import { createDraftStore } from '../core/draft.js';   // страховка в�
 import { BOARD_CATEGORIES, catShort, categoryHasPrice } from '../core/board-categories.js';
 import { keepKeyboardOnTap } from '../core/keyboard.js';   // кнопка з першого тапу при відкритій клавіатурі (09.10)
 import { ICONS } from '../core/icons.js';
+import { openMyAds } from './board-chat.js';   // екран успіху веде до своїх оголошень (20.12); цикл імпортів безпечний — виклик лише на тап
 
 // Вектор-олівець у заголовку модалки — спільна іконка з core/icons.js (дедуп,
 // раніше локальна копія EDIT_ICON_SVG з board.js; icons.js не створює циклу,
@@ -719,13 +720,43 @@ export function openBoardModal(opts = {}) {
     // композері «Стрічки» 27.07.
     draftStore.clear();
     close();
-    if (published) {
-      // Дошка вже слухає цю подію (board.js) — оновиться і покаже пост одразу.
-      window.dispatchEvent(new Event('cstl-posts-changed'));
-      showToast('Опубліковано ✓ Ви довірений автор.', 4000);
-    } else {
-      showToast('Дякуємо! Запит надіслано модератору.', 4000);
-    }
+    // Дошка вже слухає цю подію (board.js) — оновиться і покаже пост одразу.
+    if (published) window.dispatchEvent(new Event('cstl-posts-changed'));
+    openSubmitSuccess(published);
+  });
+}
+
+// ── 20.12 — ЕКРАН УСПІХУ ПІСЛЯ ПОДАЧІ (скіл ux-motion-principles, «пік-кінець») ──
+// Подати оголошення — найдовша дія застосунку (фото, назва, ціна, контакт), а
+// закінчувалась вона тостом на 4 секунди, який легко пропустити. Людина
+// запамʼятовує найсильніший і ОСТАННІЙ момент дії, тож кінець отримує власний
+// екран: галочка, що домальовується, і чесна відповідь «що далі» — опубліковано
+// одразу (довірений автор) чи чекає модератора.
+// 🔑 Друга кнопка веде туди, де людина побачить СВОЄ оголошення: «Мої оголошення»
+// на потрібній вкладці. Анімація — лише CSS і гасне під «Зменшити рух».
+export function openSubmitSuccess(published) {
+  const title = published ? 'Оголошення опубліковано' : 'Надіслано на перевірку';
+  const text = published
+    ? 'Ви довірений автор, тож оголошення вже на Дошці. Відповіді прийдуть у «Повідомлення».'
+    : 'Модератор перегляне оголошення найближчим часом. Стан видно в «Мої оголошення».';
+  const { close, el } = openModal({
+    variant: 'center',
+    className: 'bsx-modal',
+    bodyHtml: `
+      <div class="bsx">
+        <div class="bsx-mark" aria-hidden="true">
+          <svg viewBox="0 0 52 52"><circle class="bsx-ring" cx="26" cy="26" r="24"/><path class="bsx-tick" d="M15 27l7.5 7.5L37.5 19"/></svg>
+        </div>
+        <h3 class="bsx-h" role="status">${title}</h3>
+        <p class="bsx-p">${text}</p>
+        <button class="bsx-btn bsx-btn--main" type="button" data-bsx-done>Готово</button>
+        <button class="bsx-btn bsx-btn--ghost" type="button" data-bsx-mine>Мої оголошення</button>
+      </div>`,
+  });
+  el.querySelector('[data-bsx-done]').addEventListener('click', close);
+  el.querySelector('[data-bsx-mine]').addEventListener('click', () => {
+    close();
+    openMyAds(published ? 'active' : 'moderation');
   });
 }
 

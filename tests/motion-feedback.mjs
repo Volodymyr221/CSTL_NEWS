@@ -109,6 +109,61 @@ ok('невірний код: тряска поруч із текстом пом�
 const tokens = readFileSync(new URL('../style/tokens.css', import.meta.url), 'utf8');
 ok('токени тривалостей оголошені', ['--dur-instant', '--dur-fast', '--dur-base', '--dur-slow'].every(t => tokens.includes(t + ':')));
 
+// ── 4. Екран успіху після подачі оголошення («пік-кінець») ────────────────
+// Виконується СПРАВЖНЯ `openSubmitSuccess` із `community-modal.js`.
+const SX = `<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/style.css"></head><body>
+<script type="module">
+  import { openSubmitSuccess } from '/src/tabs/community-modal.js';
+  window.S = openSubmitSuccess; window.ready = true;
+</script></body></html>`;
+async function openSx(reduced) {
+  const ctx = await browser.newContext({ reducedMotion: reduced ? 'reduce' : 'no-preference', viewport: { width: 390, height: 844 }, serviceWorkers: 'block' });
+  const page = await ctx.newPage();
+  await page.route('**/__sx.html', r => r.fulfill({ contentType: 'text/html', body: SX }));
+  await page.goto(`${srv.url}/__sx.html`);
+  await page.waitForFunction(() => window.ready === true, null, { timeout: 15000 });
+  return { ctx, page };
+}
+{
+  const { ctx, page } = await openSx(false);
+  await page.evaluate(() => window.S(false));
+  await page.waitForTimeout(80);
+  const early = await page.evaluate(() => getComputedStyle(document.querySelector('.bsx-tick')).strokeDashoffset);
+  await page.waitForTimeout(900);
+  const s = await page.evaluate(() => {
+    const r = document.querySelector('.bsx-btn--main').getBoundingClientRect();
+    const g = document.querySelector('.bsx-btn--ghost').getBoundingClientRect();
+    return {
+      h: document.querySelector('.bsx-h').textContent,
+      tick: getComputedStyle(document.querySelector('.bsx-tick')).strokeDashoffset,
+      mainH: r.height, ghostH: g.height, overlap: r.bottom > g.top + 0.5,
+      over: document.querySelector('.app-modal-card').scrollWidth > document.querySelector('.app-modal-card').clientWidth,
+    };
+  });
+  ok('модерація: заголовок каже «Надіслано на перевірку»', s.h === 'Надіслано на перевірку', s.h);
+  ok('галочка ДОМАЛЬОВУЄТЬСЯ: на старті схована, в кінці намальована', parseFloat(early) > 30 && parseFloat(s.tick) === 0, `${early} → ${s.tick}`);
+  ok('кнопки ≥44px і не накладаються, картка не розпирається', s.mainH >= 44 && s.ghostH >= 44 && !s.overlap && !s.over, JSON.stringify(s));
+  await page.screenshot({ path: process.env.SX_SHOT || '/dev/null' }).catch(() => {});
+  await page.click('[data-bsx-done]');
+  await page.waitForTimeout(400);
+  ok('«Готово» закриває екран', await page.evaluate(() => !document.querySelector('.bsx')));
+  await page.evaluate(() => window.S(true));
+  ok('довірений автор: «Оголошення опубліковано»', (await page.textContent('.bsx-h')) === 'Оголошення опубліковано');
+  await ctx.close();
+}
+{
+  const { ctx, page } = await openSx(true);
+  await page.evaluate(() => window.S(false));
+  await page.waitForTimeout(60);
+  const t = await page.evaluate(() => getComputedStyle(document.querySelector('.bsx-tick')).strokeDashoffset);
+  ok('під «Зменшити рух» галочка одразу намальована', parseFloat(t) === 0, t);
+  await ctx.close();
+}
+const cm = projectFile('src/tabs/community-modal.js');
+ok('успіх подачі веде на екран, а не в тост', /draftStore\.clear\(\);\s*close\(\);[\s\S]{0,200}openSubmitSuccess\(published\)/.test(cm));
+
 await browser.close();
 await srv.stop();
 done();
