@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T13:56:40.472610+02:00",
+  "fetched_at": "2026-12-20T14:18:25.800080+02:00",
   "date": "20.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -3162,8 +3162,8 @@
       "carrier": "під.Яцишин М.М.",
       "bus": "БАЗ А 079.24",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -3177,8 +3177,8 @@
       "carrier": "Яницька В.С. 43018 Волинська о",
       "bus": "МЕРСЕДЕС-БЕНЦ",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -3192,8 +3192,8 @@
       "carrier": "Скрипцов Р.В.",
       "bus": "МЕРСЕДЕС-БЕНЦ  312 D",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -3207,8 +3207,8 @@
       "carrier": "Величко  М.П. 14",
       "bus": "",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -3222,8 +3222,8 @@
       "carrier": "Коляда О.Г.-",
       "bus": "МЕРСЕДЕС-БЕНЦ  512",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -3237,8 +3237,8 @@
       "carrier": "Небось М.І.-",
       "bus": "МЕРСЕДЕС-БЕНЦ  312 D",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -3252,8 +3252,8 @@
       "carrier": "Кузнецовске АТП 15637 м.Вараш",
       "bus": "БАЗ-А 0 79",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -3267,8 +3267,8 @@
       "carrier": "Михалюк Ю.П.-",
       "bus": "БОГДАН А0902",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
