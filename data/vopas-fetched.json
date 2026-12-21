@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T08:48:33.099075+02:00",
+  "fetched_at": "2026-12-21T09:18:39.295783+02:00",
   "date": "21.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -117,9 +117,9 @@
       "carrier": "Ярмолюк П.Є.",
       "bus": "",
       "price": null,
-      "status": "продаж припинено",
+      "status": "Рейс зірваний",
       "sale_active": false,
-      "cancelled": false,
+      "cancelled": true,
       "from": "Личани",
       "to": "Луцьк"
     },
