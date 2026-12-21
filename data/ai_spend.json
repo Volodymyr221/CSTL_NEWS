@@ -1,6 +1,61 @@
 {
   "runs": [
     {
+      "ts": 1797879810944,
+      "mission": "Громада:dedup",
+      "model": "claude-sonnet-5",
+      "input_tokens": 11139,
+      "output_tokens": 12,
+      "cache_read": 0,
+      "cache_write": 0,
+      "web_searches": 0,
+      "found": 0,
+      "cost_usd": 0.0224,
+      "note": ""
+    },
+    {
+      "ts": 1797879809181,
+      "mission": "Громада №3",
+      "model": "claude-sonnet-5",
+      "input_tokens": 6,
+      "output_tokens": 5021,
+      "cache_read": 36356,
+      "cache_write": 34082,
+      "web_searches": 4,
+      "found": 2,
+      "cost_usd": 0.1827,
+      "note": "",
+      "effort": "medium"
+    },
+    {
+      "ts": 1797879729163,
+      "mission": "Громада №2",
+      "model": "claude-sonnet-5",
+      "input_tokens": 6,
+      "output_tokens": 5069,
+      "cache_read": 35725,
+      "cache_write": 35869,
+      "web_searches": 4,
+      "found": 2,
+      "cost_usd": 0.1875,
+      "note": "",
+      "effort": "medium"
+    },
+    {
+      "ts": 1797879648597,
+      "mission": "Громада №1",
+      "model": "claude-sonnet-5",
+      "input_tokens": 6,
+      "output_tokens": 6573,
+      "cache_read": 36659,
+      "cache_write": 36504,
+      "web_searches": 4,
+      "found": 2,
+      "cost_usd": 0.2043,
+      "note": "",
+      "effort": "medium"
+    },
+    {
       "ts": 1797868827969,
       "mission": "holiday:⛪ Різдво за старим стилем (У",
       "model": "claude-sonnet-5",
@@ -730,64 +785,12 @@
       "cost_usd": 0.2011,
       "note": "",
       "effort": "medium"
-    },
-    {
-      "ts": 1797117588256,
-      "mission": "istoriya:hist:магдебурзьке-право-1564",
-      "model": "claude-opus-5",
-      "input_tokens": 4295,
-      "output_tokens": 408,
-      "cache_read": 0,
-      "cache_write": 0,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0317,
-      "note": "Олика з магдебурзьким правом: коли містечко стало самоврядним"
-    },
-    {
-      "ts": 1797115099785,
-      "mission": "holiday:⛪ Різдво за старим стилем (У",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 449,
-      "cache_read": 0,
-      "cache_write": 1231,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0076,
-      "note": ""
-    },
-    {
-      "ts": 1797115089283,
-      "mission": "holiday:⛪ Богоявлення (Водохреще, Йо",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 542,
-      "cache_read": 0,
-      "cache_write": 1282,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0086,
-      "note": ""
-    },
-    {
-      "ts": 1797115077197,
-      "mission": "holiday:🇺🇦 Новий рік",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 543,
-      "cache_read": 0,
-      "cache_write": 1238,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0085,
-      "note": ""
     }
   ],
   "totals": {
-    "cost_usd": 24.5983,
-    "runs": 451,
-    "web_searches": 340
+    "cost_usd": 25.1952,
+    "runs": 455,
+    "web_searches": 352
   },
   "months": {
     "2026-07": {
@@ -819,26 +822,26 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 2.1013,
-      "runs": 85,
-      "web_searches": 26,
-      "fair_usd": 2.1013
+      "cost_usd": 2.6982,
+      "runs": 89,
+      "web_searches": 38,
+      "fair_usd": 2.6982
     }
   },
-  "updated_ts": 1797868827969,
+  "updated_ts": 1797879810944,
   "agent_status": {
     "стан": "працює",
     "причина": "",
     "відновиться": "",
-    "ts": 1797843407084,
-    "витрачено_міс": 2.0585,
+    "ts": 1797879810184,
+    "витрачено_міс": 2.6758,
     "стеля_міс": 8.0
   },
   "agents_state": {
     "news": {
-      "стан": "стоїть",
-      "причина": "у кабінеті ≥10 чернеток — вичитай або видали, тоді агент продовжить",
-      "ts": 1797486842136
+      "стан": "працює",
+      "причина": "",
+      "ts": 1797879810183
     },
     "holiday": {
       "стан": "працює",
