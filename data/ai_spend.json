@@ -1,6 +1,71 @@
 {
   "runs": [
     {
+      "ts": 1797868827969,
+      "mission": "holiday:⛪ Різдво за старим стилем (У",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 563,
+      "cache_read": 0,
+      "cache_write": 1231,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0087,
+      "note": ""
+    },
+    {
+      "ts": 1797868814803,
+      "mission": "holiday:⛪ Богоявлення (Водохреще, Йо",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 459,
+      "cache_read": 0,
+      "cache_write": 1282,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0078,
+      "note": ""
+    },
+    {
+      "ts": 1797868804729,
+      "mission": "holiday:🇺🇦 Новий рік",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 468,
+      "cache_read": 0,
+      "cache_write": 1238,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0078,
+      "note": ""
+    },
+    {
+      "ts": 1797868794492,
+      "mission": "holiday:🇺🇦 Різдво Христове",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 581,
+      "cache_read": 0,
+      "cache_write": 1291,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.009,
+      "note": ""
+    },
+    {
+      "ts": 1797868782566,
+      "mission": "holiday:⛪ Святвечір (Надвечір'я Різд",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 625,
+      "cache_read": 0,
+      "cache_write": 1299,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0095,
+      "note": ""
+    },
+    {
       "ts": 1797770824379,
       "mission": "holiday:⛪ Різдво за старим стилем (У",
       "model": "claude-sonnet-5",
@@ -717,76 +782,11 @@
       "found": 1,
       "cost_usd": 0.0085,
       "note": ""
-    },
-    {
-      "ts": 1797115064626,
-      "mission": "holiday:🇺🇦 Різдво Христове",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 461,
-      "cache_read": 0,
-      "cache_write": 1291,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0078,
-      "note": ""
-    },
-    {
-      "ts": 1797115054741,
-      "mission": "holiday:⛪ Святвечір (Надвечір'я Різд",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 520,
-      "cache_read": 0,
-      "cache_write": 1299,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0085,
-      "note": ""
-    },
-    {
-      "ts": 1797035079923,
-      "mission": "olyka:event:державна-установа-всеукраїнський-молодіжний",
-      "model": "claude-opus-5",
-      "input_tokens": 6119,
-      "output_tokens": 388,
-      "cache_read": 0,
-      "cache_write": 0,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0403,
-      "note": "Подія в громаді: Державна установа «Всеукраїнський молодіжний центр» закликає мо"
-    },
-    {
-      "ts": 1797033121676,
-      "mission": "holiday:⛪ Різдво за старим стилем (У",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 444,
-      "cache_read": 0,
-      "cache_write": 1231,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0075,
-      "note": ""
-    },
-    {
-      "ts": 1797033111483,
-      "mission": "holiday:⛪ Богоявлення (Водохреще, Йо",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 447,
-      "cache_read": 0,
-      "cache_write": 1282,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0077,
-      "note": ""
     }
   ],
   "totals": {
-    "cost_usd": 24.5555,
-    "runs": 446,
+    "cost_usd": 24.5983,
+    "runs": 451,
     "web_searches": 340
   },
   "months": {
@@ -819,13 +819,13 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 2.0585,
-      "runs": 80,
+      "cost_usd": 2.1013,
+      "runs": 85,
       "web_searches": 26,
-      "fair_usd": 2.0585
+      "fair_usd": 2.1013
     }
   },
-  "updated_ts": 1797770824379,
+  "updated_ts": 1797868827969,
   "agent_status": {
     "стан": "працює",
     "причина": "",
