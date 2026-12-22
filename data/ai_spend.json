@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "ts": 1797952585179,
+      "mission": "istoriya:hist:олика-1915-1916",
+      "model": "claude-opus-5",
+      "input_tokens": 4300,
+      "output_tokens": 776,
+      "cache_read": 0,
+      "cache_write": 0,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0409,
+      "note": "Олика в Першій світовій: фронт біля порогу"
+    },
+    {
       "ts": 1797949861474,
       "mission": "holiday:🇺🇦 День Соборності України",
       "model": "claude-sonnet-5",
@@ -773,24 +786,11 @@
       "found": 1,
       "cost_usd": 0.0085,
       "note": ""
-    },
-    {
-      "ts": 1797301818156,
-      "mission": "holiday:⛪ Богоявлення (Водохреще, Йо",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 486,
-      "cache_read": 0,
-      "cache_write": 1282,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0081,
-      "note": ""
     }
   ],
   "totals": {
-    "cost_usd": 25.7408,
-    "runs": 465,
+    "cost_usd": 25.7817,
+    "runs": 466,
     "web_searches": 360
   },
   "months": {
@@ -823,13 +823,13 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 3.2438,
-      "runs": 99,
+      "cost_usd": 3.2847,
+      "runs": 100,
       "web_searches": 46,
-      "fair_usd": 3.2438
+      "fair_usd": 3.2847
     }
   },
-  "updated_ts": 1797949861474,
+  "updated_ts": 1797952585179,
   "agent_status": {
     "стан": "працює",
     "причина": "",
@@ -856,8 +856,8 @@
     },
     "istoriya": {
       "стан": "працює",
-      "причина": "остання чернетка: Єврейська Олика: половина містечка, якої більше немає",
-      "ts": 1797687073851
+      "причина": "остання чернетка: Олика в Першій світовій: фронт біля порогу",
+      "ts": 1797952585837
     }
   }
 }
