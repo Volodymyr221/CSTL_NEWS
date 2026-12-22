@@ -1,6 +1,33 @@
 {
   "runs": [
     {
+      "ts": 1797929893095,
+      "mission": "Громада:dedup",
+      "model": "claude-sonnet-5",
+      "input_tokens": 10834,
+      "output_tokens": 12,
+      "cache_read": 0,
+      "cache_write": 0,
+      "web_searches": 0,
+      "found": 0,
+      "cost_usd": 0.0218,
+      "note": ""
+    },
+    {
+      "ts": 1797929891458,
+      "mission": "Громада №1",
+      "model": "claude-sonnet-5",
+      "input_tokens": 12,
+      "output_tokens": 9561,
+      "cache_read": 155267,
+      "cache_write": 41633,
+      "web_searches": 4,
+      "found": 4,
+      "cost_usd": 0.2708,
+      "note": "",
+      "effort": "medium"
+    },
+    {
       "ts": 1797902894886,
       "mission": "Громада:dedup",
       "model": "claude-sonnet-5",
@@ -759,38 +786,12 @@
       "found": 1,
       "cost_usd": 0.0081,
       "note": ""
-    },
-    {
-      "ts": 1797199589605,
-      "mission": "holiday:🇺🇦 Різдво Христове",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 410,
-      "cache_read": 0,
-      "cache_write": 1291,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0073,
-      "note": ""
-    },
-    {
-      "ts": 1797199579521,
-      "mission": "holiday:⛪ Святвечір (Надвечір'я Різд",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 526,
-      "cache_read": 0,
-      "cache_write": 1299,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0085,
-      "note": ""
     }
   ],
   "totals": {
-    "cost_usd": 25.3991,
-    "runs": 457,
-    "web_searches": 356
+    "cost_usd": 25.6917,
+    "runs": 459,
+    "web_searches": 360
   },
   "months": {
     "2026-07": {
@@ -822,19 +823,19 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 2.9021,
-      "runs": 91,
-      "web_searches": 42,
-      "fair_usd": 2.9021
+      "cost_usd": 3.1947,
+      "runs": 93,
+      "web_searches": 46,
+      "fair_usd": 3.1947
     }
   },
-  "updated_ts": 1797902894886,
+  "updated_ts": 1797929893095,
   "agent_status": {
     "стан": "працює",
     "причина": "",
     "відновиться": "",
-    "ts": 1797902894216,
-    "витрачено_міс": 2.8807,
+    "ts": 1797929892460,
+    "витрачено_міс": 3.1729,
     "стеля_міс": 8.0
   },
   "agents_state": {
