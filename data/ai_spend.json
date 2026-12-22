@@ -1,6 +1,84 @@
 {
   "runs": [
     {
+      "ts": 1797949861474,
+      "mission": "holiday:🇺🇦 День Соборності України",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 503,
+      "cache_read": 0,
+      "cache_write": 1201,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.008,
+      "note": ""
+    },
+    {
+      "ts": 1797949851543,
+      "mission": "holiday:⛪ Різдво за старим стилем (У",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 408,
+      "cache_read": 0,
+      "cache_write": 1231,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0072,
+      "note": ""
+    },
+    {
+      "ts": 1797949842067,
+      "mission": "holiday:⛪ Богоявлення (Водохреще, Йо",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 494,
+      "cache_read": 0,
+      "cache_write": 1282,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0081,
+      "note": ""
+    },
+    {
+      "ts": 1797949830149,
+      "mission": "holiday:🇺🇦 Новий рік",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 450,
+      "cache_read": 0,
+      "cache_write": 1238,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0076,
+      "note": ""
+    },
+    {
+      "ts": 1797949820541,
+      "mission": "holiday:🇺🇦 Різдво Христове",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 582,
+      "cache_read": 0,
+      "cache_write": 1291,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0091,
+      "note": ""
+    },
+    {
+      "ts": 1797949807714,
+      "mission": "holiday:⛪ Святвечір (Надвечір'я Різд",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 585,
+      "cache_read": 0,
+      "cache_write": 1299,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0091,
+      "note": ""
+    },
+    {
       "ts": 1797929893095,
       "mission": "Громада:dedup",
       "model": "claude-sonnet-5",
@@ -708,89 +786,11 @@
       "found": 1,
       "cost_usd": 0.0081,
       "note": ""
-    },
-    {
-      "ts": 1797301808007,
-      "mission": "holiday:🇺🇦 Новий рік",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 597,
-      "cache_read": 0,
-      "cache_write": 1238,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0091,
-      "note": ""
-    },
-    {
-      "ts": 1797301795392,
-      "mission": "holiday:🇺🇦 Різдво Христове",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 532,
-      "cache_read": 0,
-      "cache_write": 1291,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0086,
-      "note": ""
-    },
-    {
-      "ts": 1797301783949,
-      "mission": "holiday:⛪ Святвечір (Надвечір'я Різд",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 587,
-      "cache_read": 0,
-      "cache_write": 1299,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0091,
-      "note": ""
-    },
-    {
-      "ts": 1797199622740,
-      "mission": "holiday:⛪ Різдво за старим стилем (У",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 474,
-      "cache_read": 0,
-      "cache_write": 1231,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0078,
-      "note": ""
-    },
-    {
-      "ts": 1797199611835,
-      "mission": "holiday:⛪ Богоявлення (Водохреще, Йо",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 536,
-      "cache_read": 0,
-      "cache_write": 1282,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0086,
-      "note": ""
-    },
-    {
-      "ts": 1797199600235,
-      "mission": "holiday:🇺🇦 Новий рік",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 497,
-      "cache_read": 0,
-      "cache_write": 1238,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0081,
-      "note": ""
     }
   ],
   "totals": {
-    "cost_usd": 25.6917,
-    "runs": 459,
+    "cost_usd": 25.7408,
+    "runs": 465,
     "web_searches": 360
   },
   "months": {
@@ -823,13 +823,13 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 3.1947,
-      "runs": 93,
+      "cost_usd": 3.2438,
+      "runs": 99,
       "web_searches": 46,
-      "fair_usd": 3.1947
+      "fair_usd": 3.2438
     }
   },
-  "updated_ts": 1797929893095,
+  "updated_ts": 1797949861474,
   "agent_status": {
     "стан": "працює",
     "причина": "",
@@ -846,8 +846,8 @@
     },
     "holiday": {
       "стан": "працює",
-      "причина": "остання чернетка: ⛪ Різдво за старим стилем (УПЦ МП, частина старообрядців)",
-      "ts": 1797033125532
+      "причина": "остання чернетка: 🇺🇦 День Соборності України",
+      "ts": 1797949864759
     },
     "olyka": {
       "стан": "стоїть",
