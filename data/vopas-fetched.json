@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T02:18:38.095395+02:00",
+  "fetched_at": "2026-12-24T02:48:37.759760+02:00",
   "date": "24.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -117,8 +117,8 @@
       "carrier": "Тульчинське АТП 10507 с.Нестер",
       "bus": "МАН В 3212",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
