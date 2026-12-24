@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T12:48:30.399307+02:00",
+  "fetched_at": "2026-12-24T12:50:19.579718+02:00",
   "date": "24.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -2832,8 +2832,8 @@
       "carrier": "Прибиш П.Я. заїзд",
       "bus": "ГАЛАЗ-3209.10",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
