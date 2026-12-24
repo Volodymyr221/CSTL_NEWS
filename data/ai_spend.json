@@ -1,6 +1,47 @@
 {
   "runs": [
     {
+      "ts": 1798138101302,
+      "mission": "Громада:dedup",
+      "model": "claude-sonnet-5",
+      "input_tokens": 10786,
+      "output_tokens": 12,
+      "cache_read": 0,
+      "cache_write": 0,
+      "web_searches": 0,
+      "found": 0,
+      "cost_usd": 0.0217,
+      "note": ""
+    },
+    {
+      "ts": 1798138099730,
+      "mission": "Громада №2",
+      "model": "claude-sonnet-5",
+      "input_tokens": 8,
+      "output_tokens": 4466,
+      "cache_read": 68163,
+      "cache_write": 40466,
+      "web_searches": 4,
+      "found": 2,
+      "cost_usd": 0.1995,
+      "note": "",
+      "effort": "medium"
+    },
+    {
+      "ts": 1798138027556,
+      "mission": "Громада №1",
+      "model": "claude-sonnet-5",
+      "input_tokens": 8,
+      "output_tokens": 6677,
+      "cache_read": 71072,
+      "cache_write": 38844,
+      "web_searches": 4,
+      "found": 2,
+      "cost_usd": 0.2181,
+      "note": "",
+      "effort": "medium"
+    },
+    {
       "ts": 1798121785086,
       "mission": "holiday:🇺🇦 День Соборності України",
       "model": "claude-sonnet-5",
@@ -746,52 +787,12 @@
       "found": 0,
       "cost_usd": 0.0221,
       "note": ""
-    },
-    {
-      "ts": 1797444017916,
-      "mission": "Громада №1",
-      "model": "claude-sonnet-5",
-      "input_tokens": 6,
-      "output_tokens": 7743,
-      "cache_read": 36242,
-      "cache_write": 35527,
-      "web_searches": 4,
-      "found": 3,
-      "cost_usd": 0.2135,
-      "note": "",
-      "effort": "medium"
-    },
-    {
-      "ts": 1797443697112,
-      "mission": "olyka:event:день-відкритих-дверей-в",
-      "model": "claude-opus-5",
-      "input_tokens": 6138,
-      "output_tokens": 344,
-      "cache_read": 0,
-      "cache_write": 0,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0393,
-      "note": "Подія в громаді: День відкритих дверей в Харківському національному університеті"
-    },
-    {
-      "ts": 1797442251069,
-      "mission": "holiday:⛪ Різдво за старим стилем (У",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 533,
-      "cache_read": 0,
-      "cache_write": 1231,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0084,
-      "note": ""
     }
   ],
   "totals": {
-    "cost_usd": 25.8764,
-    "runs": 478,
-    "web_searches": 360
+    "cost_usd": 26.3157,
+    "runs": 481,
+    "web_searches": 368
   },
   "months": {
     "2026-07": {
@@ -823,26 +824,26 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 3.3794,
-      "runs": 112,
-      "web_searches": 46,
-      "fair_usd": 3.3794
+      "cost_usd": 3.8187,
+      "runs": 115,
+      "web_searches": 54,
+      "fair_usd": 3.8187
     }
   },
-  "updated_ts": 1798121785086,
+  "updated_ts": 1798138101302,
   "agent_status": {
     "стан": "працює",
     "причина": "",
     "відновиться": "",
-    "ts": 1798111799418,
-    "витрачено_міс": 3.3317,
+    "ts": 1798138100733,
+    "витрачено_міс": 3.797,
     "стеля_міс": 8.0
   },
   "agents_state": {
     "news": {
-      "стан": "стоїть",
-      "причина": "у кабінеті ≥10 чернеток — вичитай або видали, тоді агент продовжить",
-      "ts": 1797958083142
+      "стан": "працює",
+      "причина": "",
+      "ts": 1798138100732
     },
     "holiday": {
       "стан": "працює",
