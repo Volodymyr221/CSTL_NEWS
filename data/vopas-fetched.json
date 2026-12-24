@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T22:18:34.138919+02:00",
+  "fetched_at": "2026-12-24T22:48:24.413174+02:00",
   "date": "24.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -6102,8 +6102,8 @@
       "carrier": "Павлюк В.І Тернопільська обл.",
       "bus": "",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
