@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T04:48:54.484604+02:00",
+  "fetched_at": "2026-12-24T05:05:30.637686+02:00",
   "date": "24.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -177,8 +177,8 @@
       "carrier": "Павлюк В.І Тернопільська обл.",
       "bus": "МАН В 3212",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -192,8 +192,8 @@
       "carrier": "Стамбульський О.Й.- м. Луцьк",
       "bus": "ПАЗ 32054",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
