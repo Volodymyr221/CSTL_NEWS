@@ -2,7 +2,7 @@
   "version": 2,
   "source": "VOPAS — vopas.com.ua (авто-оновлення)",
   "updatedAt": "26.12.2026",
-  "updatedTime": "01:18",
+  "updatedTime": "01:48",
   "carriers": {
     "під_яцишин_м_м": {
       "name": "під.Яцишин М.М.",
@@ -8012,7 +8012,7 @@
         }
       ],
       "fetchedAt": "26.12.2026",
-      "fetchedTime": "01:18"
+      "fetchedTime": "01:48"
     },
     "2026-12-27": {
       "routes": [
@@ -10054,7 +10054,7 @@
         }
       ],
       "fetchedAt": "26.12.2026",
-      "fetchedTime": "01:18"
+      "fetchedTime": "01:48"
     },
     "2026-12-28": {
       "routes": [
