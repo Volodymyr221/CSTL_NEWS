@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T19:20:08.417722+02:00",
+  "fetched_at": "2026-12-25T19:48:37.426889+02:00",
   "date": "25.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -5817,9 +5817,9 @@
       "carrier": "СДС ТРАНС",
       "bus": "ФОЛЬКСВАГЕН LT35",
       "price": null,
-      "status": "Рейс зірваний",
+      "status": "продаж припинено",
       "sale_active": false,
-      "cancelled": true,
+      "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
     },
