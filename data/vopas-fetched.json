@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T20:48:27.386590+02:00",
+  "fetched_at": "2026-12-25T21:18:33.705741+02:00",
   "date": "25.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -6057,9 +6057,9 @@
       "carrier": "Володимир-Транс ТзОВ 43000",
       "bus": "МАН В 3212",
       "price": null,
-      "status": "Рейс зірваний",
+      "status": "продаж припинено",
       "sale_active": false,
-      "cancelled": true,
+      "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
     },
@@ -6072,9 +6072,9 @@
       "carrier": "КОВЕЛЬ АТП 10706",
       "bus": "БАЗ А 079.25",
       "price": null,
-      "status": "Рейс зірваний",
+      "status": "продаж припинено",
       "sale_active": false,
-      "cancelled": true,
+      "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
     },
