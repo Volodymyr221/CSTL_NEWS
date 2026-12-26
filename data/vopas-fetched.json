@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T06:18:30.089223+02:00",
+  "fetched_at": "2026-12-26T06:48:25.750766+02:00",
   "date": "26.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -507,8 +507,8 @@
       "carrier": "Михалюк Ю.П.-",
       "bus": "БОГДАН А 09212",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -522,9 +522,9 @@
       "carrier": "під.Кушнір А.К.",
       "bus": "ПАЗ 32054",
       "price": null,
-      "status": "Рейс зірваний",
+      "status": "продаж припинено",
       "sale_active": false,
-      "cancelled": true,
+      "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
     },
@@ -537,8 +537,8 @@
       "carrier": "Скрипцов Р.В.",
       "bus": "ФОЛЬКСВАГЕН LT35",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -552,8 +552,8 @@
       "carrier": "Мошковський П.М ФОП",
       "bus": "МЕРСЕДЕС-БЕНЦ",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -567,8 +567,8 @@
       "carrier": "під.Коровицький Рожище",
       "bus": "Богдан А20210",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -582,8 +582,8 @@
       "carrier": "Павлюк В.І Тернопільська обл.",
       "bus": "",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -597,8 +597,8 @@
       "carrier": "Мілінчук В.О. 45605 с.Боратин",
       "bus": "БОГДАН А0902",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -612,8 +612,8 @@
       "carrier": "ТОВ \"Автосервіс Тур\"",
       "bus": "МЕРСЕДЕС-БЕНЦ",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
