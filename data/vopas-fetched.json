@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T07:18:25.089570+02:00",
+  "fetched_at": "2026-12-26T07:48:42.163285+02:00",
   "date": "26.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -792,8 +792,8 @@
       "carrier": "під.Хайчевський О.В.",
       "bus": "БОГДАН А0921",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -807,8 +807,8 @@
       "carrier": "під.Яцишин М.М.",
       "bus": "БАЗ-А 0 79",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -822,8 +822,8 @@
       "carrier": "ТзОВ \"АТП Луцьк\"-",
       "bus": "",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -837,8 +837,8 @@
       "carrier": "ГОРОХІВ АТП 10764 45701",
       "bus": "БАЗ 079-23",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -852,8 +852,8 @@
       "carrier": "під.Хайчевський О.В.",
       "bus": "БАЗ А 079.24",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -867,9 +867,9 @@
       "carrier": "Приходько Н.В.",
       "bus": "БАЗ А 079.24",
       "price": null,
-      "status": "Рейс зірваний",
+      "status": "продаж припинено",
       "sale_active": false,
-      "cancelled": true,
+      "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
     },
