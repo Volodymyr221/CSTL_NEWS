@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T21:59:42.930202+02:00",
+  "fetched_at": "2026-12-26T22:18:32.195738+02:00",
   "date": "26.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -5967,8 +5967,8 @@
       "carrier": "Конончук В.В.",
       "bus": "Сканія",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -5982,8 +5982,8 @@
       "carrier": "ТОВ \"САН САН БУС\"",
       "bus": "МАН В 3212",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -6012,9 +6012,9 @@
       "carrier": "ТОВ \"САН САН БУС\"",
       "bus": "",
       "price": null,
-      "status": "Рейс зірваний",
+      "status": "продаж припинено",
       "sale_active": false,
-      "cancelled": true,
+      "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
     },
