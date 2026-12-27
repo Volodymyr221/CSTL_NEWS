@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T18:48:46.511570+02:00",
+  "fetched_at": "2026-12-27T18:52:37.436259+02:00",
   "date": "27.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -5472,8 +5472,8 @@
       "carrier": "Потапчук В.І.-",
       "bus": "ЛАЗ 695",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -5487,8 +5487,8 @@
       "carrier": "Яницька В.С. 43018 Волинська о",
       "bus": "МЕРСЕДЕС-БЕНЦ",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
