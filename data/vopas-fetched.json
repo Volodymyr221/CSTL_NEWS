@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T11:48:44.184616+02:00",
+  "fetched_at": "2026-12-27T11:59:03.551498+02:00",
   "date": "27.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -2367,8 +2367,8 @@
       "carrier": "Тарасюк Ю.А.",
       "bus": "ПАЗ 3205",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -2382,8 +2382,8 @@
       "carrier": "Скрипцов Р.В.",
       "bus": "Баз  А  079.20",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -2397,8 +2397,8 @@
       "carrier": "Алексєєв І. Ю. 45500 смт.Локач",
       "bus": "МЕРСЕДЕС-БЕНЦ",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -2412,8 +2412,8 @@
       "carrier": "Процюк М.В.-м.Горохів",
       "bus": "БАЗ 079-23",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -2427,8 +2427,8 @@
       "carrier": "Приходько Н.В.",
       "bus": "БАЗ 079-23",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -3792,9 +3792,9 @@
       "carrier": "ТДВ \"Ковельське АТП \"",
       "bus": "БАЗ А 079.24",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
-      "cancelled": false,
+      "status": "Рейс зірваний",
+      "sale_active": false,
+      "cancelled": true,
       "from": "Личани",
       "to": "Луцьк"
     },
