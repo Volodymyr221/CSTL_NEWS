@@ -1,6 +1,45 @@
 {
   "runs": [
     {
+      "ts": 1798477744177,
+      "mission": "holiday:🇺🇦 День Соборності України",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 543,
+      "cache_read": 0,
+      "cache_write": 1201,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0084,
+      "note": ""
+    },
+    {
+      "ts": 1798477734112,
+      "mission": "holiday:⛪ Богоявлення (Водохреще, Йо",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 437,
+      "cache_read": 0,
+      "cache_write": 1282,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0076,
+      "note": ""
+    },
+    {
+      "ts": 1798477724297,
+      "mission": "holiday:🇺🇦 Новий рік",
+      "model": "claude-sonnet-5",
+      "input_tokens": 2,
+      "output_tokens": 540,
+      "cache_read": 0,
+      "cache_write": 1238,
+      "web_searches": 0,
+      "found": 1,
+      "cost_usd": 0.0085,
+      "note": ""
+    },
+    {
       "ts": 1798379497996,
       "mission": "holiday:🇺🇦 День Соборності України",
       "model": "claude-sonnet-5",
@@ -748,50 +787,11 @@
       "found": 1,
       "cost_usd": 0.008,
       "note": ""
-    },
-    {
-      "ts": 1797684058475,
-      "mission": "holiday:⛪ Богоявлення (Водохреще, Йо",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 436,
-      "cache_read": 0,
-      "cache_write": 1282,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0076,
-      "note": ""
-    },
-    {
-      "ts": 1797684049179,
-      "mission": "holiday:🇺🇦 Новий рік",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 509,
-      "cache_read": 0,
-      "cache_write": 1238,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0082,
-      "note": ""
-    },
-    {
-      "ts": 1797684038343,
-      "mission": "holiday:🇺🇦 Різдво Христове",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 398,
-      "cache_read": 0,
-      "cache_write": 1291,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0072,
-      "note": ""
     }
   ],
   "totals": {
-    "cost_usd": 26.662,
-    "runs": 496,
+    "cost_usd": 26.6865,
+    "runs": 499,
     "web_searches": 372
   },
   "months": {
@@ -824,13 +824,13 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 4.165,
-      "runs": 130,
+      "cost_usd": 4.1895,
+      "runs": 133,
       "web_searches": 58,
-      "fair_usd": 4.165
+      "fair_usd": 4.1895
     }
   },
-  "updated_ts": 1798379497996,
+  "updated_ts": 1798477744177,
   "agent_status": {
     "стан": "працює",
     "причина": "",
