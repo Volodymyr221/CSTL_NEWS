@@ -1,6 +1,33 @@
 {
   "runs": [
     {
+      "ts": 1798484664385,
+      "mission": "Громада:dedup",
+      "model": "claude-sonnet-5",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read": 0,
+      "cache_write": 0,
+      "web_searches": 0,
+      "found": 0,
+      "cost_usd": 0.0,
+      "note": ""
+    },
+    {
+      "ts": 1798484627245,
+      "mission": "Громада №1",
+      "model": "claude-sonnet-5",
+      "input_tokens": 6,
+      "output_tokens": 4246,
+      "cache_read": 38761,
+      "cache_write": 38219,
+      "web_searches": 4,
+      "found": 2,
+      "cost_usd": 0.1858,
+      "note": "",
+      "effort": "medium"
+    },
+    {
       "ts": 1798479637398,
       "mission": "olyka:event:україна-варта-різдва-інформаційна",
       "model": "claude-opus-5",
@@ -761,38 +788,12 @@
       "found": 1,
       "cost_usd": 0.0084,
       "note": ""
-    },
-    {
-      "ts": 1797770777724,
-      "mission": "holiday:⛪ Святвечір (Надвечір'я Різд",
-      "model": "claude-sonnet-5",
-      "input_tokens": 2,
-      "output_tokens": 543,
-      "cache_read": 0,
-      "cache_write": 1299,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0087,
-      "note": ""
-    },
-    {
-      "ts": 1797687072782,
-      "mission": "istoriya:hist:єврейська-олика",
-      "model": "claude-opus-5",
-      "input_tokens": 4463,
-      "output_tokens": 361,
-      "cache_read": 0,
-      "cache_write": 0,
-      "web_searches": 0,
-      "found": 1,
-      "cost_usd": 0.0313,
-      "note": "Єврейська Олика: половина містечка, якої більше немає"
     }
   ],
   "totals": {
-    "cost_usd": 26.7283,
-    "runs": 500,
-    "web_searches": 372
+    "cost_usd": 26.9141,
+    "runs": 502,
+    "web_searches": 376
   },
   "months": {
     "2026-07": {
@@ -824,26 +825,26 @@
       "fair_usd": 3.3424
     },
     "2026-12": {
-      "cost_usd": 4.2313,
-      "runs": 134,
-      "web_searches": 58,
-      "fair_usd": 4.2313
+      "cost_usd": 4.4171,
+      "runs": 136,
+      "web_searches": 62,
+      "fair_usd": 4.4171
     }
   },
-  "updated_ts": 1798479637398,
+  "updated_ts": 1798484664385,
   "agent_status": {
-    "стан": "працює",
-    "причина": "",
-    "відновиться": "",
-    "ts": 1798445284562,
-    "витрачено_міс": 4.165,
+    "стан": "пауза",
+    "причина": "на рахунку Anthropic немає коштів — поповни баланс (platform.claude.com → Billing)",
+    "відновиться": "після поповнення",
+    "ts": 1798484664179,
+    "витрачено_міс": 4.4171,
     "стеля_міс": 8.0
   },
   "agents_state": {
     "news": {
       "стан": "стоїть",
-      "причина": "у кабінеті ≥10 чернеток — вичитай або видали, тоді агент продовжить",
-      "ts": 1798178500560
+      "причина": "на рахунку Anthropic немає коштів — поповни баланс (platform.claude.com → Billing)",
+      "ts": 1798484664178
     },
     "holiday": {
       "стан": "працює",
