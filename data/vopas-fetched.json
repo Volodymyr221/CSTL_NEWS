@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T21:18:35.342891+02:00",
+  "fetched_at": "2026-12-29T21:48:48.437200+02:00",
   "date": "29.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -6027,8 +6027,8 @@
       "carrier": "Володимир-Транс ТзОВ 43000",
       "bus": "МАН В 3212",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -6042,8 +6042,8 @@
       "carrier": "АТАСС-БОРИСПІЛЬ ПрАТ",
       "bus": "",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
