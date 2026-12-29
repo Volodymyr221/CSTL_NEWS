@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T12:40:53.573245+02:00",
+  "fetched_at": "2026-12-29T12:48:41.066577+02:00",
   "date": "29.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -2772,8 +2772,8 @@
       "carrier": "Веснянка В.М. 45605 с.Боратин",
       "bus": "БАЗ А 079.24",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -2787,8 +2787,8 @@
       "carrier": "Процюк М.В.-м.Горохів",
       "bus": "МЕРСЕДЕС-БЕНЦ",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -2802,8 +2802,8 @@
       "carrier": "Нагорник С.Р. без дог.",
       "bus": "Мерседес Спрінтер",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
