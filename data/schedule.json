@@ -2,7 +2,7 @@
   "version": 2,
   "source": "VOPAS — vopas.com.ua (авто-оновлення)",
   "updatedAt": "30.12.2026",
-  "updatedTime": "05:48",
+  "updatedTime": "06:18",
   "carriers": {
     "під_яцишин_м_м": {
       "name": "під.Яцишин М.М.",
@@ -5505,7 +5505,7 @@
           "carrier": "під_яцишин_м_м",
           "bus": "Баз  А 091",
           "days": "щодня",
-          "status": "scheduled",
+          "status": "cancelled",
           "sale_active": false,
           "departure_time": "17:15",
           "arrival_time": "18:55",
@@ -5960,7 +5960,7 @@
         }
       ],
       "fetchedAt": "30.12.2026",
-      "fetchedTime": "05:48"
+      "fetchedTime": "06:18"
     },
     "2026-12-31": {
       "routes": [
@@ -8002,7 +8002,7 @@
         }
       ],
       "fetchedAt": "30.12.2026",
-      "fetchedTime": "05:48"
+      "fetchedTime": "06:18"
     },
     "2027-01-01": {
       "routes": [
