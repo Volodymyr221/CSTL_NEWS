@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T08:48:34.351139+02:00",
+  "fetched_at": "2026-12-30T09:03:37.240797+02:00",
   "date": "30.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -1167,8 +1167,8 @@
       "carrier": "Алексєєв І. Ю. 45500 смт.Локач",
       "bus": "Богдан А 091",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -1182,8 +1182,8 @@
       "carrier": "ТзОВ \"АТП Луцьк\"-",
       "bus": "БАЗ 079-23",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -1197,8 +1197,8 @@
       "carrier": "Гламазда В.В. Волинська обл.",
       "bus": "БАЗ А 079.24",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -1212,8 +1212,8 @@
       "carrier": "Веснянка В.М. 45605 с.Боратин",
       "bus": "БАЗ А 079.25",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
