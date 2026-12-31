@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T11:09:05.212266+02:00",
+  "fetched_at": "2026-12-31T11:18:30.499817+02:00",
   "date": "31.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -2142,8 +2142,8 @@
       "carrier": "Кирилюк С.Л.",
       "bus": "Іveko Daіly",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -2157,8 +2157,8 @@
       "carrier": "Приходько Н.В.",
       "bus": "БАЗ-А 0 79",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -2172,9 +2172,9 @@
       "carrier": "Мірчук А.І.",
       "bus": "Фольсваген Крафтер",
       "price": null,
-      "status": "Рейс зірваний",
+      "status": "продаж припинено",
       "sale_active": false,
-      "cancelled": true,
+      "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
     },
