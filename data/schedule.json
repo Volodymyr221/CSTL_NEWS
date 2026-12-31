@@ -2,7 +2,7 @@
   "version": 2,
   "source": "VOPAS — vopas.com.ua (авто-оновлення)",
   "updatedAt": "31.12.2026",
-  "updatedTime": "14:48",
+  "updatedTime": "15:18",
   "carriers": {
     "під_яцишин_м_м": {
       "name": "під.Яцишин М.М.",
@@ -7413,8 +7413,8 @@
           "carrier": "мохнюк_т_с_волинська_обл",
           "bus": "БОГДАН А0902",
           "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
+          "status": "cancelled",
+          "sale_active": false,
           "departure_time": "16:40",
           "arrival_time": "18:30",
           "duration_min": 110,
@@ -8002,7 +8002,7 @@
         }
       ],
       "fetchedAt": "31.12.2026",
-      "fetchedTime": "14:48"
+      "fetchedTime": "15:18"
     },
     "2027-01-01": {
       "routes": [
@@ -10044,7 +10044,7 @@
         }
       ],
       "fetchedAt": "31.12.2026",
-      "fetchedTime": "14:48"
+      "fetchedTime": "15:18"
     },
     "2027-01-02": {
       "routes": [
