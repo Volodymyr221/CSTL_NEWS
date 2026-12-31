@@ -2,7 +2,7 @@
   "version": 2,
   "source": "VOPAS — vopas.com.ua (авто-оновлення)",
   "updatedAt": "31.12.2026",
-  "updatedTime": "09:18",
+  "updatedTime": "09:48",
   "carriers": {
     "під_яцишин_м_м": {
       "name": "під.Яцишин М.М.",
@@ -6338,7 +6338,7 @@
           "bus": "БОГДАН А0902",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "09:20",
           "arrival_time": "10:15",
           "duration_min": 55,
@@ -7910,8 +7910,8 @@
           "carrier": "черняк_п_к_43018_волинська_обл",
           "bus": "БАЗ-А 0 79",
           "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
+          "status": "cancelled",
+          "sale_active": false,
           "departure_time": "20:05",
           "arrival_time": "21:30",
           "duration_min": 85,
@@ -8002,7 +8002,7 @@
         }
       ],
       "fetchedAt": "31.12.2026",
-      "fetchedTime": "09:18"
+      "fetchedTime": "09:48"
     },
     "2027-01-01": {
       "routes": [
@@ -8103,7 +8103,7 @@
           "carrier": "черняк_п_к_43018_волинська_обл",
           "bus": "БАЗ-А 0 79",
           "days": "щодня",
-          "status": "scheduled",
+          "status": "cancelled",
           "sale_active": false,
           "departure_time": "06:45",
           "arrival_time": "08:10",
@@ -10044,7 +10044,7 @@
         }
       ],
       "fetchedAt": "31.12.2026",
-      "fetchedTime": "09:18"
+      "fetchedTime": "09:48"
     },
     "2027-01-02": {
       "routes": [
