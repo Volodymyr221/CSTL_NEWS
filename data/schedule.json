@@ -2,7 +2,7 @@
   "version": 2,
   "source": "VOPAS — vopas.com.ua (авто-оновлення)",
   "updatedAt": "31.12.2026",
-  "updatedTime": "15:18",
+  "updatedTime": "15:48",
   "carriers": {
     "під_яцишин_м_м": {
       "name": "під.Яцишин М.М.",
@@ -7275,7 +7275,7 @@
           "bus": "",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "15:30",
           "arrival_time": "17:15",
           "duration_min": 105,
@@ -7372,7 +7372,7 @@
           "bus": "БОГДАН А0921",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "15:40",
           "arrival_time": "17:20",
           "duration_min": 100,
@@ -8002,7 +8002,7 @@
         }
       ],
       "fetchedAt": "31.12.2026",
-      "fetchedTime": "15:18"
+      "fetchedTime": "15:48"
     },
     "2027-01-01": {
       "routes": [
@@ -10044,7 +10044,7 @@
         }
       ],
       "fetchedAt": "31.12.2026",
-      "fetchedTime": "15:18"
+      "fetchedTime": "15:48"
     },
     "2027-01-02": {
       "routes": [
