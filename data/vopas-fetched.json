@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T19:18:27.016317+02:00",
+  "fetched_at": "2026-12-31T19:27:33.165296+02:00",
   "date": "31.12.2026",
   "source": "vopas.com.ua",
   "routes": [
@@ -5742,9 +5742,9 @@
       "carrier": "Шелест С.Г. м. Горохів",
       "bus": "БАЗ-А 0 79",
       "price": null,
-      "status": "Рейс зірваний",
+      "status": "продаж припинено",
       "sale_active": false,
-      "cancelled": true,
+      "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
     },
