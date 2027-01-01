@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T14:18:31.821585+02:00",
+  "fetched_at": "2027-01-01T14:25:44.288582+02:00",
   "date": "01.01.2027",
   "source": "vopas.com.ua",
   "routes": [
@@ -3417,8 +3417,8 @@
       "carrier": "під.Яцишин М.М.",
       "bus": "БАЗ-А079.19",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -3432,9 +3432,9 @@
       "carrier": "Процик О.Є.-",
       "bus": "БАЗ-А 0 79",
       "price": null,
-      "status": "Рейс зірваний",
+      "status": "продаж припинено",
       "sale_active": false,
-      "cancelled": true,
+      "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
     },
@@ -3447,8 +3447,8 @@
       "carrier": "Скрипцов Р.В.",
       "bus": "",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -3462,9 +3462,9 @@
       "carrier": "САНРАЙЗ Л.Т.Д.",
       "bus": "",
       "price": null,
-      "status": "Рейс зірваний",
+      "status": "продаж припинено",
       "sale_active": false,
-      "cancelled": true,
+      "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
     },
@@ -4497,9 +4497,9 @@
       "carrier": "Скрипцов Р.В.",
       "bus": "БАЗ А 079.24",
       "price": null,
-      "status": "Рейс зірваний",
-      "sale_active": false,
-      "cancelled": true,
+      "status": "в продажі",
+      "sale_active": true,
+      "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
     },
