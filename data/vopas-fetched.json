@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T04:48:22.843997+02:00",
+  "fetched_at": "2027-01-01T05:18:27.208293+02:00",
   "date": "01.01.2027",
   "source": "vopas.com.ua",
   "routes": [
@@ -177,8 +177,8 @@
       "carrier": "ТОВ \"ЛЮКС-РЕЙЗЕН БІС\"",
       "bus": "",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -192,8 +192,8 @@
       "carrier": "Стамбульський О.Й.- м. Луцьк",
       "bus": "ПАЗ 32054",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -207,8 +207,8 @@
       "carrier": "Павлюк В.І Тернопільська обл.",
       "bus": "МАН В 3212",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -222,8 +222,8 @@
       "carrier": "ТОВ \"МТК \"КАЗНА ТРАНС\"",
       "bus": "",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
