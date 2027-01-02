@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T03:18:53.615122+02:00",
+  "fetched_at": "2027-01-02T03:29:22.182926+02:00",
   "date": "02.01.2027",
   "source": "vopas.com.ua",
   "routes": [
@@ -147,8 +147,8 @@
       "carrier": "Павлюк В.І Тернопільська обл.",
       "bus": "МАН В 3212",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
