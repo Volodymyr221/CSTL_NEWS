@@ -2,7 +2,7 @@
   "version": 2,
   "source": "VOPAS — vopas.com.ua (авто-оновлення)",
   "updatedAt": "02.01.2027",
-  "updatedTime": "07:48",
+  "updatedTime": "08:18",
   "carriers": {
     "під_яцишин_м_м": {
       "name": "під.Яцишин М.М.",
@@ -10338,7 +10338,7 @@
           "bus": "АТАМАН А-09216",
           "days": "щодня",
           "status": "scheduled",
-          "sale_active": true,
+          "sale_active": false,
           "departure_time": "07:50",
           "arrival_time": "09:00",
           "duration_min": 70,
@@ -12086,7 +12086,7 @@
         }
       ],
       "fetchedAt": "02.01.2027",
-      "fetchedTime": "07:48"
+      "fetchedTime": "08:18"
     },
     "2027-01-03": {
       "routes": [
@@ -14128,7 +14128,7 @@
         }
       ],
       "fetchedAt": "02.01.2027",
-      "fetchedTime": "07:48"
+      "fetchedTime": "08:18"
     },
     "2027-01-04": {
       "routes": [
