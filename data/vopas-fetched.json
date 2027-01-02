@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T10:18:28.420151+02:00",
+  "fetched_at": "2027-01-02T10:20:10.365448+02:00",
   "date": "02.01.2027",
   "source": "vopas.com.ua",
   "routes": [
@@ -1767,8 +1767,8 @@
       "carrier": "Мілінчук В.О. 45605 с.Боратин",
       "bus": "",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
@@ -1782,8 +1782,8 @@
       "carrier": "Мірчук А.І.",
       "bus": "Баз  А  079.20",
       "price": null,
-      "status": "в продажі",
-      "sale_active": true,
+      "status": "продаж припинено",
+      "sale_active": false,
       "cancelled": false,
       "from": "Личани",
       "to": "Луцьк"
