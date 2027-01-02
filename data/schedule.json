@@ -2,7 +2,7 @@
   "version": 2,
   "source": "VOPAS — vopas.com.ua (авто-оновлення)",
   "updatedAt": "02.01.2027",
-  "updatedTime": "05:18",
+  "updatedTime": "05:48",
   "carriers": {
     "під_яцишин_м_м": {
       "name": "під.Яцишин М.М.",
@@ -10779,8 +10779,8 @@
           "carrier": "під_яцишин_м_м",
           "bus": "БАЗ А 079.25",
           "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
+          "status": "cancelled",
+          "sale_active": false,
           "departure_time": "12:25",
           "arrival_time": "14:10",
           "duration_min": 105,
@@ -11184,8 +11184,8 @@
           "carrier": "санрайз_л_т_д",
           "bus": "",
           "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
+          "status": "cancelled",
+          "sale_active": false,
           "departure_time": "14:25",
           "arrival_time": "16:05",
           "duration_min": 100,
@@ -11226,8 +11226,8 @@
           "carrier": "під_яцишин_м_м",
           "bus": "БАЗ А 079.24",
           "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
+          "status": "cancelled",
+          "sale_active": false,
           "departure_time": "14:55",
           "arrival_time": "16:35",
           "duration_min": 100,
@@ -11673,8 +11673,8 @@
           "carrier": "під_яцишин_м_м",
           "bus": "БАЗ-А079.19",
           "days": "щодня",
-          "status": "scheduled",
-          "sale_active": true,
+          "status": "cancelled",
+          "sale_active": false,
           "departure_time": "17:30",
           "arrival_time": "19:05",
           "duration_min": 95,
@@ -12086,7 +12086,7 @@
         }
       ],
       "fetchedAt": "02.01.2027",
-      "fetchedTime": "05:18"
+      "fetchedTime": "05:48"
     },
     "2027-01-03": {
       "routes": [
@@ -14128,7 +14128,7 @@
         }
       ],
       "fetchedAt": "02.01.2027",
-      "fetchedTime": "05:18"
+      "fetchedTime": "05:48"
     },
     "2027-01-04": {
       "routes": [
